@@ -1,0 +1,2 @@
+date,admin1,admin2,market,market_id,latitude,longitude,category,commodity,commodity_id,unit,priceflag,pricetype,currency,price,usdprice,kg_per_unit,price_kes_per_kg,month,product_median,outlier_flag
+2021-04-15,Nyanza,Kisumu,Kibuye (Kisumu),5671,-0.09,34.77,vegetables and fruits,Onions (dry),892,13 KG,actual,Wholesale,KES,3825.0,35.76,13,294.2307692307692,2021-04,70.0,True

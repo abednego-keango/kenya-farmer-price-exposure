@@ -1,0 +1,25 @@
+market,commodity,n_months,expected,missing
+Eldoret town (Uasin Gishu),Beans (rosecoco),27,69,42
+Eldoret town (Uasin Gishu),Kale,40,69,29
+Eldoret town (Uasin Gishu),"Maize (white, dry)",44,69,25
+Eldoret town (Uasin Gishu),Onions (dry),44,69,25
+Eldoret town (Uasin Gishu),"Potatoes (Irish, white)",44,69,25
+Eldoret town (Uasin Gishu),Tomatoes,43,69,26
+Kangemi (Nairobi),Beans (rosecoco),32,69,37
+Kangemi (Nairobi),Kale,17,69,52
+Kangemi (Nairobi),"Maize (white, dry)",49,69,20
+Kangemi (Nairobi),Onions (dry),38,69,31
+Kangemi (Nairobi),"Potatoes (Irish, white)",43,69,26
+Kangemi (Nairobi),Tomatoes,40,69,29
+Kathonzweni (Makueni),Beans (rosecoco),2,69,67
+Kathonzweni (Makueni),Kale,14,69,55
+Kathonzweni (Makueni),"Maize (white, dry)",38,69,31
+Kathonzweni (Makueni),Onions (dry),40,69,29
+Kathonzweni (Makueni),"Potatoes (Irish, white)",16,69,53
+Kathonzweni (Makueni),Tomatoes,39,69,30
+Kibuye (Kisumu),Beans (rosecoco),16,69,53
+Kibuye (Kisumu),Kale,41,69,28
+Kibuye (Kisumu),"Maize (white, dry)",49,69,20
+Kibuye (Kisumu),Onions (dry),26,69,43
+Kibuye (Kisumu),"Potatoes (Irish, white)",45,69,24
+Kibuye (Kisumu),Tomatoes,47,69,22
