@@ -1,0 +1,462 @@
+date,product,nairobi_kes_kg,source,source_kes_kg,gap_kes_kg
+2021-04-15,Beans (rosecoco),100.0,Kibuye (Kisumu),111.1,-11.099999999999994
+2021-06-15,Beans (rosecoco),100.0,Eldoret town (Uasin Gishu),104.16666666666667,-4.166666666666671
+2021-06-15,Beans (rosecoco),100.0,Kibuye (Kisumu),124.4,-24.400000000000006
+2021-09-15,Beans (rosecoco),110.0,Eldoret town (Uasin Gishu),112.5,-2.5
+2021-11-15,Beans (rosecoco),97.65,Eldoret town (Uasin Gishu),85.0,12.650000000000006
+2021-11-15,Beans (rosecoco),97.65,Kibuye (Kisumu),126.625,-28.974999999999994
+2021-12-15,Beans (rosecoco),92.2,Eldoret town (Uasin Gishu),66.1,26.10000000000001
+2021-12-15,Beans (rosecoco),92.2,Kibuye (Kisumu),120.25555555555556,-28.055555555555557
+2022-01-15,Beans (rosecoco),92.11666666666666,Eldoret town (Uasin Gishu),63.361111111111114,28.755555555555546
+2022-01-15,Beans (rosecoco),92.11666666666666,Kibuye (Kisumu),120.66111111111111,-28.54444444444445
+2022-02-15,Beans (rosecoco),84.43755555555556,Eldoret town (Uasin Gishu),73.88333333333334,10.554222222222222
+2022-02-15,Beans (rosecoco),84.43755555555556,Kibuye (Kisumu),119.13755555555555,-34.69999999999999
+2022-03-15,Beans (rosecoco),75.28755555555556,Eldoret town (Uasin Gishu),68.16244444444445,7.12511111111111
+2022-03-15,Beans (rosecoco),75.28755555555556,Kibuye (Kisumu),119.975,-44.68744444444444
+2022-04-15,Beans (rosecoco),73.69255555555556,Eldoret town (Uasin Gishu),100.33333333333333,-26.64077777777777
+2022-04-15,Beans (rosecoco),73.69255555555556,Kibuye (Kisumu),117.75,-44.05744444444444
+2022-06-15,Beans (rosecoco),92.22777777777777,Eldoret town (Uasin Gishu),97.91666666666667,-5.688888888888897
+2022-06-15,Beans (rosecoco),92.22777777777777,Kibuye (Kisumu),123.30555555555556,-31.077777777777783
+2022-07-15,Beans (rosecoco),103.13333333333334,Eldoret town (Uasin Gishu),107.22222222222223,-4.088888888888889
+2022-07-15,Beans (rosecoco),103.13333333333334,Kibuye (Kisumu),131.07777777777778,-27.944444444444443
+2022-08-15,Beans (rosecoco),93.3,Eldoret town (Uasin Gishu),132.0,-38.7
+2022-08-15,Beans (rosecoco),93.3,Kibuye (Kisumu),128.88,-35.58
+2022-09-15,Beans (rosecoco),95.6,Eldoret town (Uasin Gishu),132.5,-36.900000000000006
+2022-09-15,Beans (rosecoco),95.6,Kibuye (Kisumu),127.775,-32.17500000000001
+2023-02-15,Beans (rosecoco),136.7,Eldoret town (Uasin Gishu),166.25,-29.55000000000001
+2023-03-15,Beans (rosecoco),157.8,Eldoret town (Uasin Gishu),175.83333333333334,-18.03333333333333
+2023-04-15,Beans (rosecoco),154.7,Eldoret town (Uasin Gishu),172.5,-17.80000000000001
+2023-05-15,Beans (rosecoco),158.53333333333333,Eldoret town (Uasin Gishu),183.33333333333334,-24.80000000000001
+2023-06-15,Beans (rosecoco),167.85555555555555,Eldoret town (Uasin Gishu),183.95555555555555,-16.099999999999994
+2025-02-15,Beans (rosecoco),124.44,Eldoret town (Uasin Gishu),140.0,-15.560000000000002
+2025-05-15,Beans (rosecoco),125.28,Eldoret town (Uasin Gishu),171.0,-45.72
+2026-09-15,Beans (rosecoco),125.0,Eldoret town (Uasin Gishu),160.0,-35.0
+2021-02-15,Cabbage,13.301587301587302,Eldoret town (Uasin Gishu),17.150793650793652,-3.8492063492063497
+2021-03-15,Cabbage,12.301587301587302,Eldoret town (Uasin Gishu),25.833333333333332,-13.53174603174603
+2021-03-15,Cabbage,12.301587301587302,Kathonzweni (Makueni),37.5,-25.198412698412696
+2021-03-15,Cabbage,12.301587301587302,Kibuye (Kisumu),40.0,-27.698412698412696
+2021-04-15,Cabbage,6.198412698412699,Eldoret town (Uasin Gishu),37.5,-31.3015873015873
+2021-04-15,Cabbage,6.198412698412699,Kathonzweni (Makueni),35.0,-28.8015873015873
+2021-04-15,Cabbage,6.198412698412699,Kibuye (Kisumu),45.0,-38.801587301587304
+2021-05-15,Cabbage,10.0,Eldoret town (Uasin Gishu),45.0,-35.0
+2021-05-15,Cabbage,10.0,Kathonzweni (Makueni),24.896825396825395,-14.896825396825395
+2021-05-15,Cabbage,10.0,Kibuye (Kisumu),38.75396825396825,-28.753968253968253
+2021-06-15,Cabbage,11.674603174603174,Eldoret town (Uasin Gishu),26.11111111111111,-14.436507936507937
+2021-06-15,Cabbage,11.674603174603174,Kibuye (Kisumu),46.0,-34.32539682539682
+2021-09-15,Cabbage,13.34920634920635,Eldoret town (Uasin Gishu),40.0,-26.650793650793652
+2021-10-15,Cabbage,14.571428571428571,Eldoret town (Uasin Gishu),40.0,-25.42857142857143
+2021-10-15,Cabbage,14.571428571428571,Kathonzweni (Makueni),29.166666666666668,-14.595238095238097
+2021-11-15,Cabbage,21.25,Eldoret town (Uasin Gishu),46.199999999999996,-24.949999999999996
+2021-11-15,Cabbage,21.25,Kathonzweni (Makueni),31.666666666666668,-10.416666666666668
+2021-12-15,Cabbage,14.968253968253968,Eldoret town (Uasin Gishu),39.682539682539684,-24.714285714285715
+2021-12-15,Cabbage,14.968253968253968,Kathonzweni (Makueni),35.0,-20.03174603174603
+2022-01-15,Cabbage,15.634920634920634,Eldoret town (Uasin Gishu),42.07142857142857,-26.436507936507937
+2022-01-15,Cabbage,15.634920634920634,Kathonzweni (Makueni),35.0,-19.365079365079367
+2022-02-15,Cabbage,16.875,Eldoret town (Uasin Gishu),32.5,-15.625
+2022-02-15,Cabbage,16.875,Kathonzweni (Makueni),33.333333333333336,-16.458333333333336
+2022-03-15,Cabbage,18.75,Eldoret town (Uasin Gishu),37.699999999999996,-18.949999999999996
+2022-03-15,Cabbage,18.75,Kathonzweni (Makueni),35.0,-16.25
+2022-05-15,Cabbage,24.0,Eldoret town (Uasin Gishu),43.541666666666664,-19.541666666666664
+2022-05-15,Cabbage,24.0,Kathonzweni (Makueni),33.333333333333336,-9.333333333333336
+2022-06-15,Cabbage,30.0,Eldoret town (Uasin Gishu),20.976190476190474,9.023809523809526
+2022-06-15,Cabbage,30.0,Kathonzweni (Makueni),32.5,-2.5
+2022-07-15,Cabbage,20.0,Eldoret town (Uasin Gishu),14.793650793650794,5.206349206349206
+2022-07-15,Cabbage,20.0,Kathonzweni (Makueni),33.75396825396825,-13.753968253968253
+2022-08-15,Cabbage,13.083333333333334,Eldoret town (Uasin Gishu),10.25,2.833333333333334
+2022-08-15,Cabbage,13.083333333333334,Kathonzweni (Makueni),33.333333333333336,-20.25
+2022-09-15,Cabbage,24.537460317460315,Eldoret town (Uasin Gishu),14.733333333333334,9.804126984126981
+2022-09-15,Cabbage,24.537460317460315,Kathonzweni (Makueni),32.0,-7.462539682539685
+2022-10-15,Cabbage,14.033333333333333,Eldoret town (Uasin Gishu),19.25,-5.216666666666667
+2022-10-15,Cabbage,14.033333333333333,Kathonzweni (Makueni),30.0,-15.966666666666667
+2022-11-15,Cabbage,17.5,Eldoret town (Uasin Gishu),24.8015873015873,-7.3015873015873005
+2022-12-15,Cabbage,20.5,Eldoret town (Uasin Gishu),22.396825396825395,-1.8968253968253954
+2023-01-15,Cabbage,22.150793650793652,Eldoret town (Uasin Gishu),28.849206349206348,-6.698412698412696
+2023-03-15,Cabbage,35.0,Eldoret town (Uasin Gishu),42.73015873015873,-7.730158730158728
+2023-05-15,Cabbage,24.787460317460315,Eldoret town (Uasin Gishu),23.0,1.7874603174603152
+2023-06-15,Cabbage,25.523809523809526,Eldoret town (Uasin Gishu),24.69047619047619,0.8333333333333357
+2023-06-15,Cabbage,25.523809523809526,Kibuye (Kisumu),50.0,-24.476190476190474
+2023-07-15,Cabbage,28.88888888888889,Eldoret town (Uasin Gishu),25.238095238095237,3.650793650793652
+2023-07-15,Cabbage,28.88888888888889,Kathonzweni (Makueni),18.896825396825395,9.992063492063494
+2024-01-15,Cabbage,8.253968253968255,Kathonzweni (Makueni),33.300000000000004,-25.04603174603175
+2024-05-15,Cabbage,12.5,Eldoret town (Uasin Gishu),50.0,-37.5
+2024-05-15,Cabbage,12.5,Kathonzweni (Makueni),27.706349206349206,-15.206349206349206
+2024-07-15,Cabbage,10.0,Eldoret town (Uasin Gishu),38.75396825396825,-28.753968253968253
+2024-07-15,Cabbage,10.0,Kathonzweni (Makueni),38.0,-28.0
+2025-02-15,Cabbage,11.67,Eldoret town (Uasin Gishu),35.0,-23.33
+2025-02-15,Cabbage,11.67,Kathonzweni (Makueni),16.75,-5.08
+2025-03-15,Cabbage,30.0,Kathonzweni (Makueni),18.83,11.170000000000002
+2025-05-15,Cabbage,20.0,Eldoret town (Uasin Gishu),32.5,-12.5
+2025-05-15,Cabbage,20.0,Kathonzweni (Makueni),26.25,-6.25
+2021-03-15,Kale,10.0,Eldoret town (Uasin Gishu),26.12,-16.12
+2021-03-15,Kale,10.0,Kibuye (Kisumu),27.96,-17.96
+2022-02-15,Kale,25.0,Eldoret town (Uasin Gishu),70.0,-45.0
+2022-02-15,Kale,25.0,Kibuye (Kisumu),32.225,-7.225000000000001
+2022-03-15,Kale,15.0,Eldoret town (Uasin Gishu),70.0,-55.0
+2022-03-15,Kale,15.0,Kibuye (Kisumu),31.825,-16.825
+2022-04-15,Kale,15.0,Eldoret town (Uasin Gishu),55.0,-40.0
+2022-04-15,Kale,15.0,Kibuye (Kisumu),32.7,-17.700000000000003
+2022-05-15,Kale,21.3334,Eldoret town (Uasin Gishu),43.333400000000005,-22.000000000000004
+2022-05-15,Kale,21.3334,Kibuye (Kisumu),28.9,-7.5665999999999976
+2022-07-15,Kale,24.0,Eldoret town (Uasin Gishu),12.28,11.72
+2022-07-15,Kale,24.0,Kibuye (Kisumu),28.88,-4.879999999999999
+2022-08-15,Kale,18.0,Eldoret town (Uasin Gishu),10.57,7.43
+2022-08-15,Kale,18.0,Kibuye (Kisumu),28.3,-10.3
+2022-10-15,Kale,22.0,Eldoret town (Uasin Gishu),15.9166,6.083399999999999
+2022-10-15,Kale,22.0,Kibuye (Kisumu),27.25,-5.25
+2022-11-15,Kale,23.0,Eldoret town (Uasin Gishu),21.58,1.4200000000000017
+2022-11-15,Kale,23.0,Kibuye (Kisumu),23.46,-0.46000000000000085
+2022-12-15,Kale,25.0,Eldoret town (Uasin Gishu),23.2,1.8000000000000007
+2022-12-15,Kale,25.0,Kibuye (Kisumu),30.0,-5.0
+2023-01-15,Kale,27.5,Eldoret town (Uasin Gishu),60.0,-32.5
+2023-01-15,Kale,27.5,Kibuye (Kisumu),20.8,6.699999999999999
+2023-02-15,Kale,33.3,Eldoret town (Uasin Gishu),70.0,-36.7
+2023-02-15,Kale,33.3,Kibuye (Kisumu),74.8334,-41.5334
+2023-05-15,Kale,29.1666,Eldoret town (Uasin Gishu),22.9166,6.25
+2023-05-15,Kale,29.1666,Kibuye (Kisumu),30.0,-0.833400000000001
+2023-06-15,Kale,23.76,Eldoret town (Uasin Gishu),30.7,-6.939999999999998
+2023-06-15,Kale,23.76,Kibuye (Kisumu),24.66,-0.8999999999999986
+2023-07-15,Kale,31.12,Eldoret town (Uasin Gishu),32.5,-1.379999999999999
+2023-07-15,Kale,31.12,Kibuye (Kisumu),22.5,8.620000000000001
+2024-05-15,Kale,25.0,Eldoret town (Uasin Gishu),41.26,-16.259999999999998
+2025-08-15,Kale,30.0,Kibuye (Kisumu),41.67,-11.670000000000002
+2021-02-15,"Maize (white, dry)",30.0,Eldoret town (Uasin Gishu),27.644444444444446,2.3555555555555543
+2021-02-15,"Maize (white, dry)",30.0,Kibuye (Kisumu),42.93333333333333,-12.93333333333333
+2021-03-15,"Maize (white, dry)",28.533333333333335,Eldoret town (Uasin Gishu),40.0,-11.466666666666665
+2021-03-15,"Maize (white, dry)",28.533333333333335,Kathonzweni (Makueni),30.0,-1.466666666666665
+2021-03-15,"Maize (white, dry)",28.533333333333335,Kibuye (Kisumu),40.0,-11.466666666666665
+2021-04-15,"Maize (white, dry)",27.8,Eldoret town (Uasin Gishu),35.93333333333333,-8.13333333333333
+2021-04-15,"Maize (white, dry)",27.8,Kathonzweni (Makueni),29.455555555555556,-1.655555555555555
+2021-04-15,"Maize (white, dry)",27.8,Kibuye (Kisumu),38.9,-11.099999999999998
+2021-06-15,"Maize (white, dry)",33.9,Eldoret town (Uasin Gishu),29.466666666666665,4.433333333333334
+2021-06-15,"Maize (white, dry)",33.9,Kathonzweni (Makueni),30.0,3.8999999999999986
+2021-06-15,"Maize (white, dry)",33.9,Kibuye (Kisumu),40.0,-6.100000000000001
+2021-07-15,"Maize (white, dry)",40.0,Eldoret town (Uasin Gishu),33.477777777777774,6.522222222222226
+2021-07-15,"Maize (white, dry)",40.0,Kibuye (Kisumu),40.0,0.0
+2021-09-15,"Maize (white, dry)",40.0,Eldoret town (Uasin Gishu),36.355555555555554,3.6444444444444457
+2021-10-15,"Maize (white, dry)",29.377777777777776,Eldoret town (Uasin Gishu),38.333333333333336,-8.95555555555556
+2021-10-15,"Maize (white, dry)",29.377777777777776,Kathonzweni (Makueni),28.0,1.3777777777777764
+2021-11-15,"Maize (white, dry)",35.625,Eldoret town (Uasin Gishu),33.333333333333336,2.2916666666666643
+2021-11-15,"Maize (white, dry)",35.625,Kathonzweni (Makueni),27.5,8.125
+2021-11-15,"Maize (white, dry)",35.625,Kibuye (Kisumu),35.025,0.6000000000000014
+2021-12-15,"Maize (white, dry)",33.43333333333333,Eldoret town (Uasin Gishu),34.077777777777776,-0.6444444444444457
+2021-12-15,"Maize (white, dry)",33.43333333333333,Kibuye (Kisumu),35.55555555555556,-2.122222222222227
+2022-01-15,"Maize (white, dry)",35.3,Kathonzweni (Makueni),38.0,-2.700000000000003
+2022-01-15,"Maize (white, dry)",35.3,Kibuye (Kisumu),41.1,-5.800000000000004
+2022-02-15,"Maize (white, dry)",34.3,Eldoret town (Uasin Gishu),38.05,-3.75
+2022-02-15,"Maize (white, dry)",34.3,Kathonzweni (Makueni),37.0,-2.700000000000003
+2022-02-15,"Maize (white, dry)",34.3,Kibuye (Kisumu),43.3,-9.0
+2022-03-15,"Maize (white, dry)",32.425,Eldoret town (Uasin Gishu),35.55,-3.125
+2022-03-15,"Maize (white, dry)",32.425,Kathonzweni (Makueni),37.0,-4.575000000000003
+2022-03-15,"Maize (white, dry)",32.425,Kibuye (Kisumu),43.85,-11.425000000000004
+2022-04-15,"Maize (white, dry)",39.17411111111111,Eldoret town (Uasin Gishu),43.47222222222222,-4.298111111111112
+2022-04-15,"Maize (white, dry)",39.17411111111111,Kathonzweni (Makueni),42.0,-2.8258888888888904
+2022-04-15,"Maize (white, dry)",39.17411111111111,Kibuye (Kisumu),48.86666666666667,-9.692555555555558
+2022-05-15,"Maize (white, dry)",40.36666666666667,Eldoret town (Uasin Gishu),46.5,-6.133333333333333
+2022-05-15,"Maize (white, dry)",40.36666666666667,Kathonzweni (Makueni),47.5,-7.133333333333333
+2022-05-15,"Maize (white, dry)",40.36666666666667,Kibuye (Kisumu),53.3,-12.93333333333333
+2022-06-15,"Maize (white, dry)",58.5,Eldoret town (Uasin Gishu),66.53333333333333,-8.033333333333331
+2022-06-15,"Maize (white, dry)",58.5,Kathonzweni (Makueni),56.666666666666664,1.8333333333333357
+2022-06-15,"Maize (white, dry)",58.5,Kibuye (Kisumu),64.45555555555555,-5.955555555555549
+2022-07-15,"Maize (white, dry)",56.611111111111114,Eldoret town (Uasin Gishu),90.31111111111112,-33.7
+2022-07-15,"Maize (white, dry)",56.611111111111114,Kathonzweni (Makueni),66.5,-9.888888888888886
+2022-07-15,"Maize (white, dry)",56.611111111111114,Kibuye (Kisumu),75.6,-18.98888888888888
+2022-08-15,"Maize (white, dry)",60.275,Eldoret town (Uasin Gishu),65.25,-4.975000000000001
+2022-08-15,"Maize (white, dry)",60.275,Kathonzweni (Makueni),65.0,-4.725000000000001
+2022-08-15,"Maize (white, dry)",60.275,Kibuye (Kisumu),68.48,-8.205000000000005
+2022-09-15,"Maize (white, dry)",63.20666666666667,Eldoret town (Uasin Gishu),59.7,3.5066666666666677
+2022-09-15,"Maize (white, dry)",63.20666666666667,Kathonzweni (Makueni),70.0,-6.7933333333333294
+2022-09-15,"Maize (white, dry)",63.20666666666667,Kibuye (Kisumu),65.575,-2.3683333333333323
+2022-10-15,"Maize (white, dry)",64.2208888888889,Eldoret town (Uasin Gishu),59.833333333333336,4.387555555555558
+2022-10-15,"Maize (white, dry)",64.2208888888889,Kibuye (Kisumu),68.9,-4.679111111111112
+2022-11-15,"Maize (white, dry)",62.22222222222222,Eldoret town (Uasin Gishu),57.333333333333336,4.888888888888886
+2022-11-15,"Maize (white, dry)",62.22222222222222,Kibuye (Kisumu),80.0,-17.77777777777778
+2022-12-15,"Maize (white, dry)",64.2,Eldoret town (Uasin Gishu),61.46666666666667,2.7333333333333343
+2022-12-15,"Maize (white, dry)",64.2,Kibuye (Kisumu),58.9,5.300000000000004
+2023-01-15,"Maize (white, dry)",57.44444444444444,Eldoret town (Uasin Gishu),63.766666666666666,-6.322222222222223
+2023-01-15,"Maize (white, dry)",57.44444444444444,Kibuye (Kisumu),59.455555555555556,-2.011111111111113
+2023-02-15,"Maize (white, dry)",58.07088888888889,Eldoret town (Uasin Gishu),66.11111111111111,-8.040222222222226
+2023-02-15,"Maize (white, dry)",58.07088888888889,Kibuye (Kisumu),60.0,-1.929111111111112
+2023-03-15,"Maize (white, dry)",66.52222222222223,Eldoret town (Uasin Gishu),71.87777777777778,-5.355555555555554
+2023-03-15,"Maize (white, dry)",66.52222222222223,Kibuye (Kisumu),58.9,7.622222222222227
+2023-04-15,"Maize (white, dry)",67.60333333333334,Eldoret town (Uasin Gishu),77.83333333333333,-10.22999999999999
+2023-04-15,"Maize (white, dry)",67.60333333333334,Kibuye (Kisumu),60.0,7.603333333333339
+2023-05-15,"Maize (white, dry)",70.31166666666667,Eldoret town (Uasin Gishu),84.5,-14.188333333333333
+2023-05-15,"Maize (white, dry)",70.31166666666667,Kibuye (Kisumu),70.73333333333333,-0.42166666666666686
+2023-06-15,"Maize (white, dry)",66.62222222222222,Eldoret town (Uasin Gishu),90.42222222222222,-23.799999999999997
+2023-06-15,"Maize (white, dry)",66.62222222222222,Kibuye (Kisumu),83.68888888888888,-17.066666666666663
+2023-07-15,"Maize (white, dry)",66.58888888888889,Eldoret town (Uasin Gishu),90.0,-23.41111111111111
+2023-07-15,"Maize (white, dry)",66.58888888888889,Kathonzweni (Makueni),68.05555555555556,-1.4666666666666686
+2023-07-15,"Maize (white, dry)",66.58888888888889,Kibuye (Kisumu),87.03333333333333,-20.444444444444443
+2023-12-15,"Maize (white, dry)",50.55,Kathonzweni (Makueni),50.0,0.5499999999999972
+2024-01-15,"Maize (white, dry)",46.7,Kathonzweni (Makueni),51.0,-4.299999999999997
+2024-04-15,"Maize (white, dry)",52.0,Eldoret town (Uasin Gishu),45.0,7.0
+2024-04-15,"Maize (white, dry)",52.0,Kathonzweni (Makueni),30.0,22.0
+2024-05-15,"Maize (white, dry)",40.644444444444446,Eldoret town (Uasin Gishu),44.0,-3.3555555555555543
+2024-05-15,"Maize (white, dry)",40.644444444444446,Kathonzweni (Makueni),30.0,10.644444444444446
+2024-07-15,"Maize (white, dry)",38.888888888888886,Eldoret town (Uasin Gishu),42.5,-3.6111111111111143
+2024-07-15,"Maize (white, dry)",38.888888888888886,Kathonzweni (Makueni),35.0,3.8888888888888857
+2024-12-15,"Maize (white, dry)",43.89,Kathonzweni (Makueni),40.0,3.8900000000000006
+2024-12-15,"Maize (white, dry)",43.89,Kibuye (Kisumu),43.33,0.5600000000000023
+2025-01-15,"Maize (white, dry)",44.0,Kathonzweni (Makueni),45.0,-1.0
+2025-01-15,"Maize (white, dry)",44.0,Kibuye (Kisumu),49.07,-5.07
+2025-02-15,"Maize (white, dry)",47.336,Eldoret town (Uasin Gishu),43.214333333333336,4.121666666666663
+2025-02-15,"Maize (white, dry)",47.336,Kathonzweni (Makueni),47.5,-0.16400000000000148
+2025-02-15,"Maize (white, dry)",47.336,Kibuye (Kisumu),48.89,-1.554000000000002
+2025-03-15,"Maize (white, dry)",49.629999999999995,Kathonzweni (Makueni),50.0,-0.37000000000000455
+2025-03-15,"Maize (white, dry)",49.629999999999995,Kibuye (Kisumu),48.89,0.7399999999999949
+2025-05-15,"Maize (white, dry)",52.959999999999994,Eldoret town (Uasin Gishu),55.0,-2.0400000000000063
+2025-05-15,"Maize (white, dry)",52.959999999999994,Kathonzweni (Makueni),54.0,-1.0400000000000063
+2025-05-15,"Maize (white, dry)",52.959999999999994,Kibuye (Kisumu),61.11,-8.150000000000006
+2025-07-15,"Maize (white, dry)",52.775,Kibuye (Kisumu),58.89,-6.115000000000002
+2025-08-15,"Maize (white, dry)",48.89,Kibuye (Kisumu),57.78,-8.89
+2025-10-15,"Maize (white, dry)",46.388888888888886,Kathonzweni (Makueni),50.0,-3.6111111111111143
+2026-01-15,"Maize (white, dry)",48.34,Kibuye (Kisumu),48.89,-0.5499999999999972
+2026-02-15,"Maize (white, dry)",51.11,Kibuye (Kisumu),57.78,-6.670000000000002
+2026-03-15,"Maize (white, dry)",50.0,Kibuye (Kisumu),57.78,-7.780000000000001
+2026-07-15,"Maize (white, dry)",47.78,Kibuye (Kisumu),58.33255555555556,-10.552555555555557
+2026-08-15,"Maize (white, dry)",42.553333333333335,Eldoret town (Uasin Gishu),70.0,-27.446666666666665
+2026-08-15,"Maize (white, dry)",42.553333333333335,Kibuye (Kisumu),51.11166666666667,-8.558333333333337
+2026-09-15,"Maize (white, dry)",45.55555555555556,Eldoret town (Uasin Gishu),41.43333333333333,4.122222222222227
+2026-09-15,"Maize (white, dry)",45.55555555555556,Kibuye (Kisumu),48.888888888888886,-3.3333333333333286
+2021-02-15,Onions (dry),62.53846153846154,Eldoret town (Uasin Gishu),38.76923076923077,23.769230769230774
+2021-03-15,Onions (dry),97.07692307692308,Eldoret town (Uasin Gishu),52.07692307692308,45.0
+2021-03-15,Onions (dry),97.07692307692308,Kathonzweni (Makueni),50.0,47.07692307692308
+2021-03-15,Onions (dry),97.07692307692308,Kibuye (Kisumu),78.84615384615384,18.23076923076924
+2021-06-15,Onions (dry),54.30769230769231,Eldoret town (Uasin Gishu),73.38461538461539,-19.07692307692308
+2021-06-15,Onions (dry),54.30769230769231,Kathonzweni (Makueni),50.0,4.307692307692307
+2021-06-15,Onions (dry),54.30769230769231,Kibuye (Kisumu),78.84615384615384,-24.538461538461533
+2021-07-15,Onions (dry),48.92307692307692,Eldoret town (Uasin Gishu),50.0,-1.0769230769230802
+2021-07-15,Onions (dry),48.92307692307692,Kathonzweni (Makueni),50.0,-1.0769230769230802
+2021-07-15,Onions (dry),48.92307692307692,Kibuye (Kisumu),69.23076923076923,-20.307692307692307
+2021-09-15,Onions (dry),51.15384615384615,Eldoret town (Uasin Gishu),53.30769230769231,-2.1538461538461533
+2021-10-15,Onions (dry),68.15384615384616,Eldoret town (Uasin Gishu),63.92307692307692,4.230769230769241
+2021-10-15,Onions (dry),68.15384615384616,Kathonzweni (Makueni),50.0,18.15384615384616
+2021-11-15,Onions (dry),58.8,Eldoret town (Uasin Gishu),63.62461538461538,-4.8246153846153845
+2021-11-15,Onions (dry),58.8,Kathonzweni (Makueni),60.0,-1.2000000000000028
+2021-11-15,Onions (dry),58.8,Kibuye (Kisumu),76.9,-18.10000000000001
+2021-12-15,Onions (dry),76.76923076923077,Eldoret town (Uasin Gishu),71.23076923076923,5.538461538461547
+2021-12-15,Onions (dry),76.76923076923077,Kathonzweni (Makueni),60.0,16.769230769230774
+2022-01-15,Onions (dry),71.6923076923077,Eldoret town (Uasin Gishu),69.15384615384616,2.538461538461533
+2022-01-15,Onions (dry),71.6923076923077,Kathonzweni (Makueni),60.0,11.692307692307693
+2022-01-15,Onions (dry),71.6923076923077,Kibuye (Kisumu),92.3076923076923,-20.615384615384613
+2022-02-15,Onions (dry),60.97461538461538,Eldoret town (Uasin Gishu),66.66692307692307,-5.692307692307686
+2022-02-15,Onions (dry),60.97461538461538,Kathonzweni (Makueni),60.0,0.9746153846153831
+2022-02-15,Onions (dry),60.97461538461538,Kibuye (Kisumu),78.82461538461538,-17.85
+2022-03-15,Onions (dry),53.77538461538462,Eldoret town (Uasin Gishu),86.66692307692308,-32.89153846153847
+2022-03-15,Onions (dry),53.77538461538462,Kathonzweni (Makueni),46.66692307692308,7.10846153846154
+2022-03-15,Onions (dry),53.77538461538462,Kibuye (Kisumu),76.9,-23.12461538461539
+2022-04-15,Onions (dry),48.589999999999996,Eldoret town (Uasin Gishu),87.07692307692308,-38.486923076923084
+2022-04-15,Onions (dry),48.589999999999996,Kathonzweni (Makueni),60.0,-11.410000000000004
+2022-04-15,Onions (dry),48.589999999999996,Kibuye (Kisumu),100.0,-51.410000000000004
+2022-05-15,Onions (dry),56.60846153846153,Eldoret town (Uasin Gishu),50.0,6.608461538461533
+2022-05-15,Onions (dry),56.60846153846153,Kathonzweni (Makueni),60.0,-3.3915384615384667
+2022-05-15,Onions (dry),56.60846153846153,Kibuye (Kisumu),92.30000000000001,-35.69153846153848
+2022-06-15,Onions (dry),60.30769230769231,Eldoret town (Uasin Gishu),70.0,-9.692307692307693
+2022-06-15,Onions (dry),60.30769230769231,Kathonzweni (Makueni),60.0,0.3076923076923066
+2022-07-15,Onions (dry),61.61538461538461,Eldoret town (Uasin Gishu),50.69230769230769,10.92307692307692
+2022-07-15,Onions (dry),61.61538461538461,Kathonzweni (Makueni),50.0,11.615384615384613
+2022-07-15,Onions (dry),61.61538461538461,Kibuye (Kisumu),92.3076923076923,-30.692307692307693
+2022-08-15,Onions (dry),58.95,Eldoret town (Uasin Gishu),43.3,15.650000000000006
+2022-08-15,Onions (dry),58.95,Kathonzweni (Makueni),56.66692307692308,2.2830769230769263
+2022-08-15,Onions (dry),58.95,Kibuye (Kisumu),92.30000000000001,-33.35000000000001
+2022-09-15,Onions (dry),65.66692307692307,Eldoret town (Uasin Gishu),43.96692307692308,21.69999999999999
+2022-09-15,Onions (dry),65.66692307692307,Kathonzweni (Makueni),58.0,7.666923076923069
+2022-09-15,Onions (dry),65.66692307692307,Kibuye (Kisumu),92.30000000000001,-26.633076923076942
+2022-10-15,Onions (dry),59.08307692307692,Eldoret town (Uasin Gishu),42.5,16.583076923076923
+2022-10-15,Onions (dry),59.08307692307692,Kathonzweni (Makueni),60.0,-0.9169230769230765
+2022-10-15,Onions (dry),59.08307692307692,Kibuye (Kisumu),107.69999999999999,-48.616923076923065
+2022-11-15,Onions (dry),65.23076923076923,Eldoret town (Uasin Gishu),37.84615384615385,27.38461538461538
+2022-12-15,Onions (dry),69.76923076923077,Eldoret town (Uasin Gishu),40.69230769230769,29.07692307692308
+2023-01-15,Onions (dry),69.84615384615384,Eldoret town (Uasin Gishu),43.76923076923077,26.076923076923073
+2023-01-15,Onions (dry),69.84615384615384,Kibuye (Kisumu),92.3076923076923,-22.461538461538467
+2023-02-15,Onions (dry),75.5,Eldoret town (Uasin Gishu),43.91692307692308,31.583076923076923
+2023-03-15,Onions (dry),73.3076923076923,Eldoret town (Uasin Gishu),45.84615384615385,27.46153846153846
+2023-05-15,Onions (dry),71.66692307692307,Eldoret town (Uasin Gishu),52.83307692307692,18.833846153846146
+2023-05-15,Onions (dry),71.66692307692307,Kibuye (Kisumu),107.69999999999999,-36.03307692307692
+2023-06-15,Onions (dry),83.15384615384616,Eldoret town (Uasin Gishu),106.23076923076923,-23.076923076923066
+2023-06-15,Onions (dry),83.15384615384616,Kibuye (Kisumu),80.0,3.1538461538461604
+2023-07-15,Onions (dry),75.0,Eldoret town (Uasin Gishu),122.53846153846153,-47.53846153846153
+2023-07-15,Onions (dry),75.0,Kathonzweni (Makueni),96.84615384615384,-21.84615384615384
+2024-04-15,Onions (dry),86.6923076923077,Kathonzweni (Makueni),215.0,-128.30769230769232
+2024-05-15,Onions (dry),76.0,Eldoret town (Uasin Gishu),145.0,-69.0
+2024-05-15,Onions (dry),76.0,Kathonzweni (Makueni),166.0,-90.0
+2024-07-15,Onions (dry),57.53846153846154,Eldoret town (Uasin Gishu),85.84615384615384,-28.3076923076923
+2024-07-15,Onions (dry),57.53846153846154,Kathonzweni (Makueni),86.6923076923077,-29.153846153846153
+2025-02-15,Onions (dry),75.0,Eldoret town (Uasin Gishu),60.0,15.0
+2025-02-15,Onions (dry),75.0,Kathonzweni (Makueni),92.5,-17.5
+2025-02-15,Onions (dry),75.0,Kibuye (Kisumu),117.94999999999999,-42.94999999999999
+2025-03-15,Onions (dry),56.57,Kathonzweni (Makueni),100.0,-43.43
+2025-03-15,Onions (dry),56.57,Kibuye (Kisumu),69.23,-12.660000000000004
+2025-10-15,Onions (dry),80.0,Kathonzweni (Makueni),70.0,10.0
+2026-09-15,Onions (dry),65.0,Eldoret town (Uasin Gishu),84.0,-19.0
+2021-02-15,"Potatoes (Irish, white)",34.0,Eldoret town (Uasin Gishu),35.36,-1.3599999999999994
+2021-03-15,"Potatoes (Irish, white)",35.16,Eldoret town (Uasin Gishu),29.0,6.159999999999997
+2021-03-15,"Potatoes (Irish, white)",35.16,Kibuye (Kisumu),28.0,7.159999999999997
+2021-04-15,"Potatoes (Irish, white)",31.2,Eldoret town (Uasin Gishu),41.34,-10.140000000000004
+2021-04-15,"Potatoes (Irish, white)",31.2,Kibuye (Kisumu),48.0,-16.8
+2021-05-15,"Potatoes (Irish, white)",54.0,Eldoret town (Uasin Gishu),40.88,13.119999999999997
+2021-05-15,"Potatoes (Irish, white)",54.0,Kathonzweni (Makueni),35.0,19.0
+2021-06-15,"Potatoes (Irish, white)",24.0,Eldoret town (Uasin Gishu),31.54,-7.539999999999999
+2021-06-15,"Potatoes (Irish, white)",24.0,Kathonzweni (Makueni),30.0,-6.0
+2021-06-15,"Potatoes (Irish, white)",24.0,Kibuye (Kisumu),40.0,-16.0
+2021-07-15,"Potatoes (Irish, white)",22.5,Eldoret town (Uasin Gishu),22.0,0.5
+2021-07-15,"Potatoes (Irish, white)",22.5,Kathonzweni (Makueni),50.0,-27.5
+2021-07-15,"Potatoes (Irish, white)",22.5,Kibuye (Kisumu),31.34,-8.84
+2021-09-15,"Potatoes (Irish, white)",23.0,Eldoret town (Uasin Gishu),18.12,4.879999999999999
+2021-10-15,"Potatoes (Irish, white)",26.66,Eldoret town (Uasin Gishu),27.18,-0.5199999999999996
+2021-10-15,"Potatoes (Irish, white)",26.66,Kathonzweni (Makueni),43.34,-16.680000000000003
+2021-11-15,"Potatoes (Irish, white)",35.833400000000005,Eldoret town (Uasin Gishu),36.2334,-0.3999999999999986
+2021-11-15,"Potatoes (Irish, white)",35.833400000000005,Kathonzweni (Makueni),43.333400000000005,-7.5
+2021-11-15,"Potatoes (Irish, white)",35.833400000000005,Kibuye (Kisumu),46.5,-10.666599999999995
+2021-12-15,"Potatoes (Irish, white)",39.56,Eldoret town (Uasin Gishu),38.52,1.0399999999999991
+2021-12-15,"Potatoes (Irish, white)",39.56,Kathonzweni (Makueni),50.0,-10.439999999999998
+2021-12-15,"Potatoes (Irish, white)",39.56,Kibuye (Kisumu),39.5,0.060000000000002274
+2022-01-15,"Potatoes (Irish, white)",38.56,Eldoret town (Uasin Gishu),33.96,4.600000000000001
+2022-01-15,"Potatoes (Irish, white)",38.56,Kathonzweni (Makueni),50.0,-11.439999999999998
+2022-01-15,"Potatoes (Irish, white)",38.56,Kibuye (Kisumu),46.26,-7.699999999999996
+2022-02-15,"Potatoes (Irish, white)",39.825,Eldoret town (Uasin Gishu),39.0,0.8250000000000028
+2022-02-15,"Potatoes (Irish, white)",39.825,Kathonzweni (Makueni),50.0,-10.174999999999997
+2022-02-15,"Potatoes (Irish, white)",39.825,Kibuye (Kisumu),55.5,-15.674999999999997
+2022-03-15,"Potatoes (Irish, white)",40.3,Eldoret town (Uasin Gishu),34.875,5.424999999999997
+2022-03-15,"Potatoes (Irish, white)",40.3,Kathonzweni (Makueni),46.666599999999995,-6.366599999999998
+2022-03-15,"Potatoes (Irish, white)",40.3,Kibuye (Kisumu),57.5,-17.200000000000003
+2022-05-15,"Potatoes (Irish, white)",48.916599999999995,Eldoret town (Uasin Gishu),50.625,-1.7084000000000046
+2022-05-15,"Potatoes (Irish, white)",48.916599999999995,Kathonzweni (Makueni),46.666599999999995,2.25
+2022-05-15,"Potatoes (Irish, white)",48.916599999999995,Kibuye (Kisumu),54.0,-5.083400000000005
+2022-06-15,"Potatoes (Irish, white)",50.88,Eldoret town (Uasin Gishu),40.94,9.940000000000005
+2022-06-15,"Potatoes (Irish, white)",50.88,Kathonzweni (Makueni),47.5,3.3800000000000026
+2022-06-15,"Potatoes (Irish, white)",50.88,Kibuye (Kisumu),44.0,6.880000000000003
+2022-07-15,"Potatoes (Irish, white)",49.88,Eldoret town (Uasin Gishu),28.72,21.160000000000004
+2022-07-15,"Potatoes (Irish, white)",49.88,Kathonzweni (Makueni),50.0,-0.11999999999999744
+2022-07-15,"Potatoes (Irish, white)",49.88,Kibuye (Kisumu),47.0,2.8800000000000026
+2022-08-15,"Potatoes (Irish, white)",42.8666,Eldoret town (Uasin Gishu),30.28,12.586599999999997
+2022-08-15,"Potatoes (Irish, white)",42.8666,Kathonzweni (Makueni),46.666599999999995,-3.799999999999997
+2022-08-15,"Potatoes (Irish, white)",42.8666,Kibuye (Kisumu),52.4,-9.5334
+2022-09-15,"Potatoes (Irish, white)",45.4,Eldoret town (Uasin Gishu),42.4,3.0
+2022-09-15,"Potatoes (Irish, white)",45.4,Kathonzweni (Makueni),46.0,-0.6000000000000014
+2022-09-15,"Potatoes (Irish, white)",45.4,Kibuye (Kisumu),48.0,-2.6000000000000014
+2022-10-15,"Potatoes (Irish, white)",48.625,Eldoret town (Uasin Gishu),75.0734,-26.448400000000007
+2022-10-15,"Potatoes (Irish, white)",48.625,Kathonzweni (Makueni),40.0,8.625
+2022-10-15,"Potatoes (Irish, white)",48.625,Kibuye (Kisumu),90.0,-41.375
+2022-11-15,"Potatoes (Irish, white)",49.52,Eldoret town (Uasin Gishu),66.02,-16.499999999999993
+2022-11-15,"Potatoes (Irish, white)",49.52,Kibuye (Kisumu),89.5,-39.98
+2022-12-15,"Potatoes (Irish, white)",51.56,Eldoret town (Uasin Gishu),38.86,12.700000000000003
+2022-12-15,"Potatoes (Irish, white)",51.56,Kibuye (Kisumu),73.34,-21.78
+2023-01-15,"Potatoes (Irish, white)",61.56,Eldoret town (Uasin Gishu),38.86,22.700000000000003
+2023-01-15,"Potatoes (Irish, white)",61.56,Kibuye (Kisumu),88.5,-26.939999999999998
+2023-02-15,"Potatoes (Irish, white)",68.75,Eldoret town (Uasin Gishu),39.462399999999995,29.287600000000005
+2023-02-15,"Potatoes (Irish, white)",68.75,Kibuye (Kisumu),83.3334,-14.583399999999997
+2023-03-15,"Potatoes (Irish, white)",59.32,Eldoret town (Uasin Gishu),53.88,5.439999999999998
+2023-03-15,"Potatoes (Irish, white)",59.32,Kibuye (Kisumu),77.5,-18.18
+2023-04-15,"Potatoes (Irish, white)",63.625,Eldoret town (Uasin Gishu),62.958400000000005,0.6665999999999954
+2023-04-15,"Potatoes (Irish, white)",63.625,Kibuye (Kisumu),90.0,-26.375
+2023-05-15,"Potatoes (Irish, white)",65.0,Eldoret town (Uasin Gishu),62.3724,2.627600000000001
+2023-05-15,"Potatoes (Irish, white)",65.0,Kibuye (Kisumu),90.0,-25.0
+2023-06-15,"Potatoes (Irish, white)",58.88,Eldoret town (Uasin Gishu),40.26,18.620000000000005
+2023-06-15,"Potatoes (Irish, white)",58.88,Kibuye (Kisumu),81.0,-22.119999999999997
+2023-07-15,"Potatoes (Irish, white)",63.76,Eldoret town (Uasin Gishu),41.62,22.14
+2023-07-15,"Potatoes (Irish, white)",63.76,Kathonzweni (Makueni),50.0,13.759999999999998
+2023-07-15,"Potatoes (Irish, white)",63.76,Kibuye (Kisumu),82.0,-18.240000000000002
+2023-09-15,"Potatoes (Irish, white)",40.0,Eldoret town (Uasin Gishu),60.0,-20.0
+2024-05-15,"Potatoes (Irish, white)",59.72,Eldoret town (Uasin Gishu),58.0,1.7199999999999989
+2024-07-15,"Potatoes (Irish, white)",50.0,Eldoret town (Uasin Gishu),62.5,-12.5
+2024-12-15,"Potatoes (Irish, white)",39.17,Kibuye (Kisumu),78.8,-39.629999999999995
+2025-02-15,"Potatoes (Irish, white)",63.857200000000006,Eldoret town (Uasin Gishu),48.0,15.857200000000006
+2025-03-15,"Potatoes (Irish, white)",40.0,Kibuye (Kisumu),84.0,-44.0
+2025-05-15,"Potatoes (Irish, white)",55.0,Eldoret town (Uasin Gishu),44.17,10.829999999999998
+2025-05-15,"Potatoes (Irish, white)",55.0,Kibuye (Kisumu),97.0,-42.0
+2025-06-15,"Potatoes (Irish, white)",45.0,Eldoret town (Uasin Gishu),48.33,-3.3299999999999983
+2025-06-15,"Potatoes (Irish, white)",45.0,Kibuye (Kisumu),95.0,-50.0
+2025-08-15,"Potatoes (Irish, white)",54.0,Kibuye (Kisumu),60.0,-6.0
+2026-08-15,"Potatoes (Irish, white)",40.0,Eldoret town (Uasin Gishu),65.0,-25.0
+2026-08-15,"Potatoes (Irish, white)",40.0,Kibuye (Kisumu),94.8,-54.8
+2026-09-15,"Potatoes (Irish, white)",50.0,Eldoret town (Uasin Gishu),74.96,-24.959999999999994
+2026-09-15,"Potatoes (Irish, white)",50.0,Kibuye (Kisumu),134.0,-84.0
+2021-03-15,Tomatoes,50.90625,Eldoret town (Uasin Gishu),55.671875,-4.765625
+2021-03-15,Tomatoes,50.90625,Kathonzweni (Makueni),40.0,10.90625
+2021-03-15,Tomatoes,50.90625,Kibuye (Kisumu),59.4375,-8.53125
+2021-04-15,Tomatoes,108.296875,Eldoret town (Uasin Gishu),92.234375,16.0625
+2021-04-15,Tomatoes,108.296875,Kathonzweni (Makueni),50.46875,57.828125
+2021-05-15,Tomatoes,86.703125,Eldoret town (Uasin Gishu),77.453125,9.25
+2021-05-15,Tomatoes,86.703125,Kathonzweni (Makueni),53.046875,33.65625
+2021-05-15,Tomatoes,86.703125,Kibuye (Kisumu),106.671875,-19.96875
+2021-06-15,Tomatoes,53.546875,Eldoret town (Uasin Gishu),54.171875,-0.625
+2021-06-15,Tomatoes,53.546875,Kathonzweni (Makueni),40.0,13.546875
+2021-06-15,Tomatoes,53.546875,Kibuye (Kisumu),122.0,-68.453125
+2021-07-15,Tomatoes,44.65625,Eldoret town (Uasin Gishu),55.0,-10.34375
+2021-07-15,Tomatoes,44.65625,Kathonzweni (Makueni),40.0,4.65625
+2021-07-15,Tomatoes,44.65625,Kibuye (Kisumu),106.671875,-62.015625
+2021-09-15,Tomatoes,58.203125,Eldoret town (Uasin Gishu),70.828125,-12.625
+2021-10-15,Tomatoes,59.46875,Eldoret town (Uasin Gishu),77.5,-18.03125
+2021-10-15,Tomatoes,59.46875,Kathonzweni (Makueni),43.328125,16.140625
+2021-11-15,Tomatoes,59.025,Eldoret town (Uasin Gishu),91.125,-32.1
+2021-11-15,Tomatoes,59.025,Kathonzweni (Makueni),45.0,14.024999999999999
+2021-11-15,Tomatoes,59.025,Kibuye (Kisumu),89.275,-30.250000000000007
+2021-12-15,Tomatoes,48.359375,Eldoret town (Uasin Gishu),78.9375,-30.578125
+2021-12-15,Tomatoes,48.359375,Kathonzweni (Makueni),40.0,8.359375
+2021-12-15,Tomatoes,48.359375,Kibuye (Kisumu),85.71875,-37.359375
+2022-01-15,Tomatoes,49.96875,Eldoret town (Uasin Gishu),91.65625,-41.6875
+2022-01-15,Tomatoes,49.96875,Kathonzweni (Makueni),40.0,9.96875
+2022-01-15,Tomatoes,49.96875,Kibuye (Kisumu),74.84375,-24.875
+2022-02-15,Tomatoes,43.9,Eldoret town (Uasin Gishu),94.4,-50.50000000000001
+2022-02-15,Tomatoes,43.9,Kathonzweni (Makueni),40.0,3.8999999999999986
+2022-02-15,Tomatoes,43.9,Kibuye (Kisumu),87.175,-43.275
+2022-03-15,Tomatoes,45.225,Eldoret town (Uasin Gishu),68.76671875,-23.541718749999994
+2022-03-15,Tomatoes,45.225,Kathonzweni (Makueni),45.0,0.22500000000000142
+2022-03-15,Tomatoes,45.225,Kibuye (Kisumu),87.5,-42.275
+2022-04-15,Tomatoes,55.421875,Eldoret town (Uasin Gishu),59.33328125,-3.911406249999999
+2022-04-15,Tomatoes,55.421875,Kathonzweni (Makueni),40.0,15.421875
+2022-04-15,Tomatoes,55.421875,Kibuye (Kisumu),92.90625,-37.484375
+2022-05-15,Tomatoes,53.77921875,Eldoret town (Uasin Gishu),48.33328125,5.445937499999999
+2022-05-15,Tomatoes,53.77921875,Kathonzweni (Makueni),41.66671875,12.112499999999997
+2022-05-15,Tomatoes,53.77921875,Kibuye (Kisumu),87.5,-33.72078125
+2022-06-15,Tomatoes,62.390625,Eldoret town (Uasin Gishu),78.640625,-16.25
+2022-06-15,Tomatoes,62.390625,Kathonzweni (Makueni),40.0,22.390625
+2022-06-15,Tomatoes,62.390625,Kibuye (Kisumu),92.90625,-30.515625
+2022-07-15,Tomatoes,58.3125,Eldoret town (Uasin Gishu),73.1875,-14.875
+2022-07-15,Tomatoes,58.3125,Kathonzweni (Makueni),38.75,19.5625
+2022-07-15,Tomatoes,58.3125,Kibuye (Kisumu),93.953125,-35.640625
+2022-08-15,Tomatoes,51.225,Eldoret town (Uasin Gishu),46.6009375,4.624062500000001
+2022-08-15,Tomatoes,51.225,Kathonzweni (Makueni),43.33328125,7.891718750000003
+2022-08-15,Tomatoes,51.225,Kibuye (Kisumu),86.56,-35.335
+2022-09-15,Tomatoes,56.07,Eldoret town (Uasin Gishu),53.949375,2.120624999999997
+2022-09-15,Tomatoes,56.07,Kathonzweni (Makueni),43.0,13.07
+2022-09-15,Tomatoes,56.07,Kibuye (Kisumu),80.35,-24.279999999999994
+2022-10-15,Tomatoes,63.25,Eldoret town (Uasin Gishu),43.37265625,19.87734375
+2022-10-15,Tomatoes,63.25,Kathonzweni (Makueni),45.0,18.25
+2022-10-15,Tomatoes,63.25,Kibuye (Kisumu),71.45,-8.200000000000003
+2022-11-15,Tomatoes,53.953125,Eldoret town (Uasin Gishu),38.65625,15.296875
+2022-11-15,Tomatoes,53.953125,Kibuye (Kisumu),61.15625,-7.203125
+2022-12-15,Tomatoes,67.328125,Eldoret town (Uasin Gishu),59.546875,7.78125
+2022-12-15,Tomatoes,67.328125,Kibuye (Kisumu),69.0625,-1.734375
+2023-01-15,Tomatoes,62.5,Eldoret town (Uasin Gishu),67.265625,-4.765625
+2023-01-15,Tomatoes,62.5,Kibuye (Kisumu),91.796875,-29.296875
+2023-02-15,Tomatoes,67.3,Eldoret town (Uasin Gishu),77.51453125,-10.214531250000007
+2023-02-15,Tomatoes,67.3,Kibuye (Kisumu),114.25,-46.95
+2023-03-15,Tomatoes,78.09375,Eldoret town (Uasin Gishu),64.953125,13.140625
+2023-03-15,Tomatoes,78.09375,Kibuye (Kisumu),113.546875,-35.453125
+2023-05-15,Tomatoes,84.71671875,Eldoret town (Uasin Gishu),51.90328125,32.8134375
+2023-05-15,Tomatoes,84.71671875,Kibuye (Kisumu),73.83328125,10.8834375
+2023-06-15,Tomatoes,80.671875,Eldoret town (Uasin Gishu),54.28125,26.390625
+2023-06-15,Tomatoes,80.671875,Kibuye (Kisumu),110.703125,-30.03125
+2023-07-15,Tomatoes,50.828125,Eldoret town (Uasin Gishu),47.015625,3.8125
+2023-07-15,Tomatoes,50.828125,Kathonzweni (Makueni),38.296875,12.53125
+2023-07-15,Tomatoes,50.828125,Kibuye (Kisumu),105.703125,-54.875
+2023-09-15,Tomatoes,57.1,Eldoret town (Uasin Gishu),65.625,-8.524999999999999
+2024-05-15,Tomatoes,79.0,Eldoret town (Uasin Gishu),87.234375,-8.234375
+2024-05-15,Tomatoes,79.0,Kathonzweni (Makueni),77.5,1.5
+2024-07-15,Tomatoes,53.33328125,Eldoret town (Uasin Gishu),89.44265625,-36.109375
+2024-07-15,Tomatoes,53.33328125,Kathonzweni (Makueni),55.671875,-2.338593750000001
+2025-01-15,Tomatoes,80.0,Kathonzweni (Makueni),60.0,20.0
+2025-01-15,Tomatoes,80.0,Kibuye (Kisumu),134.29,-54.28999999999999
+2025-02-15,Tomatoes,50.0,Eldoret town (Uasin Gishu),90.0,-40.0
+2025-02-15,Tomatoes,50.0,Kathonzweni (Makueni),56.25,-6.25
+2025-02-15,Tomatoes,50.0,Kibuye (Kisumu),135.715,-85.715
+2025-03-15,Tomatoes,65.0,Kathonzweni (Makueni),53.33,11.670000000000002
+2025-03-15,Tomatoes,65.0,Kibuye (Kisumu),107.14,-42.14
+2025-08-15,Tomatoes,46.66671875,Kibuye (Kisumu),157.14,-110.47328124999999
+2025-10-15,Tomatoes,45.0,Kathonzweni (Makueni),50.0,-5.0
+2026-01-15,Tomatoes,61.54,Kibuye (Kisumu),92.86,-31.32
+2026-02-15,Tomatoes,69.23,Kibuye (Kisumu),108.93,-39.7
+2026-03-15,Tomatoes,48.57,Kibuye (Kisumu),145.7159375,-97.1459375
+2026-07-15,Tomatoes,45.0,Kibuye (Kisumu),184.2840625,-139.2840625

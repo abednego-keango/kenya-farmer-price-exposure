@@ -1,0 +1,29 @@
+market,product,n,median_price,mom_median,mom_stdev
+Eldoret town (Uasin Gishu),Beans (rosecoco),26,128.5,0.3590909090909046,16.876571463957973
+Eldoret town (Uasin Gishu),Cabbage,44,32.5,2.0820463480479496,25.054730825007457
+Eldoret town (Uasin Gishu),Kale,39,32.5,0.0,43.96682152086679
+Eldoret town (Uasin Gishu),"Maize (white, dry)",43,45.0,2.7777777777777777,17.29947015180962
+Eldoret town (Uasin Gishu),Onions (dry),43,60.0,1.5402380529401472,26.88339419334571
+Eldoret town (Uasin Gishu),"Potatoes (Irish, white)",43,41.62,3.2,26.316776960566536
+Eldoret town (Uasin Gishu),Tomatoes,42,65.2890625,0.7643495817709836,188.60109275867472
+Kangemi (Nairobi),Beans (rosecoco),31,106.66333333333334,0.67502410800386,16.534212598397023
+Kangemi (Nairobi),Cabbage,31,17.5,9.155766944114143,44.62181963999726
+Kangemi (Nairobi),Kale,16,24.5,9.347826086956522,42.71939859625924
+Kangemi (Nairobi),"Maize (white, dry)",48,48.615,0.1253132832080194,11.74108353498303
+Kangemi (Nairobi),Onions (dry),37,69.76923076923077,-2.2381951731374694,32.92135309755876
+Kangemi (Nairobi),"Potatoes (Irish, white)",42,49.7,3.3461831828166906,23.83212951520925
+Kangemi (Nairobi),Tomatoes,39,58.203125,-0.7461902259590145,28.40491844364395
+Kathonzweni (Makueni),Beans (rosecoco),1,110.0,-2.2222222222222223,
+Kathonzweni (Makueni),Cabbage,38,27.706349206349206,-1.8730895838231825,22.162683742415037
+Kathonzweni (Makueni),Kale,13,33.333400000000005,4.771428571428577,21.05872805584635
+Kathonzweni (Makueni),"Maize (white, dry)",37,40.0,0.0,15.146919417323419
+Kathonzweni (Makueni),Onions (dry),39,70.0,0.0,25.027593285810962
+Kathonzweni (Makueni),"Potatoes (Irish, white)",15,46.666599999999995,0.0,20.266225080357998
+Kathonzweni (Makueni),Tomatoes,38,46.665,0.0,25.274393165652455
+Kibuye (Kisumu),Beans (rosecoco),15,124.4,0.0,4.986339392098915
+Kibuye (Kisumu),Cabbage,5,45.0,12.5,20.722608496879452
+Kibuye (Kisumu),Kale,40,30.9675,-2.564155124653739,49.07952506516516
+Kibuye (Kisumu),"Maize (white, dry)",48,55.54,0.9518791199685426,12.58738335097447
+Kibuye (Kisumu),Onions (dry),25,92.3076923076923,0.0,59.560037643945726
+Kibuye (Kisumu),"Potatoes (Irish, white)",44,80.5,0.6172839506172839,36.54887677889587
+Kibuye (Kisumu),Tomatoes,46,107.6575,0.18640665328362652,26.11303722682401
