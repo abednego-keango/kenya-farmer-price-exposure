@@ -1,0 +1,27 @@
+market,product,n,median_kes_per_kg,median_seasonal_amplitude,glut_share,years_used_for_amplitude
+Eldoret town (Uasin Gishu),Beans (rosecoco),27,132.0,76.52,0.2963,2
+Kangemi (Nairobi),Beans (rosecoco),32,105.27,29.44,0.0625,1
+Kibuye (Kisumu),Beans (rosecoco),16,123.85,13.33,0.0,1
+Eldoret town (Uasin Gishu),Cabbage,45,32.5,24.39,0.3111,4
+Kangemi (Nairobi),Cabbage,32,17.19,15.98,0.3438,2
+Kathonzweni (Makueni),Cabbage,39,27.71,12.61,0.2051,2
+Eldoret town (Uasin Gishu),Kale,40,31.6,60.0,0.325,3
+Kangemi (Nairobi),Kale,17,24.0,10.0,0.2353,1
+Kathonzweni (Makueni),Kale,14,31.67,,0.0,0
+Kibuye (Kisumu),Kale,41,30.82,14.74,0.1463,3
+Eldoret town (Uasin Gishu),"Maize (white, dry)",44,44.5,12.36,0.1818,3
+Kangemi (Nairobi),"Maize (white, dry)",49,48.34,19.76,0.2041,3
+Kathonzweni (Makueni),"Maize (white, dry)",38,39.0,27.0,0.3158,2
+Kibuye (Kisumu),"Maize (white, dry)",49,53.3,15.55,0.1837,4
+Eldoret town (Uasin Gishu),Onions (dry),44,60.0,41.92,0.25,2
+Kangemi (Nairobi),Onions (dry),38,68.96,35.63,0.1316,2
+Kathonzweni (Makueni),Onions (dry),40,68.35,15.0,0.2,3
+Kibuye (Kisumu),Onions (dry),26,92.3,30.8,0.1154,1
+Eldoret town (Uasin Gishu),"Potatoes (Irish, white)",44,41.48,24.1,0.2045,3
+Kangemi (Nairobi),"Potatoes (Irish, white)",43,49.52,28.75,0.2558,3
+Kathonzweni (Makueni),"Potatoes (Irish, white)",16,46.67,10.0,0.125,1
+Kibuye (Kisumu),"Potatoes (Irish, white)",45,80.0,44.0,0.3556,3
+Eldoret town (Uasin Gishu),Tomatoes,43,64.95,38.06,0.2093,3
+Kangemi (Nairobi),Tomatoes,40,57.65,33.89,0.125,3
+Kathonzweni (Makueni),Tomatoes,39,45.0,13.05,0.0769,3
+Kibuye (Kisumu),Tomatoes,47,107.14,85.12,0.1702,3
