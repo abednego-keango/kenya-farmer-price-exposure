@@ -23,7 +23,7 @@ This README documents the data and method. It is not a Finding, and no Finding h
 | Markets | Eldoret town (Uasin Gishu); Kangemi (Nairobi); Kathonzweni (Makueni); Kibuye (Kisumu) |
 | Products | Beans (rosecoco); Cabbage; Kale; Maize (white, dry); Onions (dry); Potatoes (Irish, white); Tomatoes |
 
-The raw file contains observations to 15 October 2026. The panel ends at September 2026 because [FILL: state your true reason, e.g. "October 2026 may be incomplete" or "the window was fixed before the latest update"].
+The raw file contains observations to 15 October 2026. The panel ends in September 2026 because the window is January 2021 through the latest month present in this extract (September 2026).
 
 Product names follow the WFP labels for this window. The older labels "Maize (white)" and "Beans (dry)" belong to the earlier staples project, [kenya-staple-price-gaps](https://github.com/abednego-keango/kenya-staple-price-gaps), and are not used here. Potato colours and bean varieties are not mixed.
 
@@ -193,6 +193,7 @@ Kangemi is cheaper than most comparison markets, especially Kibuye. Nairobi's pr
 | `data/clean/kpi_coverage.csv` | n, consecutive pairs, years with 8+ months |
 | `data/clean/outliers_flagged.csv` | The 7 flagged rows |
 | `data/clean/scenario_demo.csv` | Demonstration only: 15% vs 5% loss and +0/+3 KES/kg extras are stated assumptions, not measured costs |
+| `kpi_volatility_excl_flagged.csv` | volatility excluding flagged rows |
 
 ## How to reproduce
 
@@ -206,6 +207,7 @@ python notebooks\04_data_tests.py
 python notebooks\05_kpis.py
 python notebooks\07_extra_kpis.py
 python notebooks\08_robustness_checks.py
+python notebooks\09_flags_and_volatility.py
 ```
 
 `06_scenario.py` regenerates the labelled demo file only and is not part of the core pipeline.
