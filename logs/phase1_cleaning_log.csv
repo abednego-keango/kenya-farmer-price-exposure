@@ -1,6 +1,6 @@
 step,rows,why
-raw,29297,full WFP file
-wholesale_only,9400,drop retail
+raw,29298,full WFP file
+wholesale_only,9401,drop retail
 window_2021_2026,4991,Jan 2021–Sep 2026
 panel_markets,1466,four named markets
 shortlist_no_cabbage,834,cabbage held for unit check
