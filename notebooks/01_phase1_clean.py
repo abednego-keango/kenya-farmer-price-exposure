@@ -8,7 +8,7 @@ log_dir = root / "logs"
 clean_dir.mkdir(parents=True, exist_ok=True)
 log_dir.mkdir(parents=True, exist_ok=True)
 
-df = pd.read_csv(raw, skiprows=[1])
+df = pd.read_csv(raw)
 df["date"] = pd.to_datetime(df["date"])
 n0 = len(df)
 log = [{"step": "raw", "rows": n0, "why": "full WFP file"}]
