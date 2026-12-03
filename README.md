@@ -23,7 +23,7 @@ This README documents the data and method. It is not a Finding, and no Finding h
 | Markets | Eldoret town (Uasin Gishu); Kangemi (Nairobi); Kathonzweni (Makueni); Kibuye (Kisumu) |
 | Products | Beans (rosecoco); Cabbage; Kale; Maize (white, dry); Onions (dry); Potatoes (Irish, white); Tomatoes |
 
-The raw file contains observations to 15 October 2026. The panel ends in September 2026 because the window is January 2021 through the latest month present in this extract (September 2026).
+The raw file contains observations to 15 October 2026. The window was fixed in Phase 1 as January 2021 – September 2026, so the October 2026 observations in the raw file are not included in the panel.
 
 Product names follow the WFP labels for this window. The older labels "Maize (white)" and "Beans (dry)" belong to the earlier staples project, [kenya-staple-price-gaps](https://github.com/abednego-keango/kenya-staple-price-gaps), and are not used here. Potato colours and bean varieties are not mixed.
 
@@ -97,7 +97,7 @@ Standard deviation of consecutive-month % change, by product, across markets wit
 | Cabbage | about 20–47% (unit unverified) |
 | Kale | about 20–51% (see Limits) |
 
-Staples are calmer than the perishables on these four markets. Beans rest on few pairs (5 to 19 per market).
+Staples are calmer than the perishables on these four markets. Beans rest on few pairs (13 to 19 per qualifying market).
 
 **Eldoret tomatoes** show how one value can distort volatility: about 30% across 36 consecutive pairs and about 26% after excluding the fall into 6.67 (35 pairs). The typical absolute monthly move is about 16%. The rebound to May 2024 spans a missing April, so the consecutive-month rule already excludes it. An earlier calculation that did not restrict to consecutive months gave about 189% and is superseded.
 
@@ -179,7 +179,7 @@ Gross spreads, Kangemi minus comparison market, same month (n ≥ 8):
 
 *Cabbage unit unverified.
 
-Kangemi is cheaper than most comparison markets, especially Kibuye. Nairobi's price is higher in most months only for Kathonzweni tomatoes (about +12 KES/kg in 88% of 25 months), Eldoret potatoes (about +2, 64% of 36), and Eldoret onions (about +5, 57% of 30).
+Kangemi is cheaper than most comparison markets, especially Kibuye. Nairobi's price is higher in most months for Kathonzweni tomatoes (about +12 KES/kg in 88% of 25 months), Eldoret potatoes (about +2, 64% of 36), Eldoret onions (about +5, 57% of 30), and, marginally, Kathonzweni onions (about +0.3, 52% of 23, essentially a tie).
 
 **Excluded from claims** (kept in the panel): Kathonzweni Beans (rosecoco), n = 2; Kibuye Cabbage, n = 6 (5 paired months).
 
@@ -188,12 +188,12 @@ Kangemi is cheaper than most comparison markets, especially Kibuye. Nairobi's pr
 | File | Contents |
 |---|---|
 | `data/clean/kpi_volatility.csv` | Consecutive-month volatility (pairs, median absolute % change, standard deviation) |
+| `data/clean/kpi_volatility_excl_flagged.csv` | Consecutive-month volatility excluding the 7 flagged rows |
 | `data/clean/kpi_spreads.csv` | Gross Kangemi-minus-comparison-market spreads |
 | `data/clean/kpi_extra.csv` | Seasonal amplitude and glut share (minimum n = 8) |
 | `data/clean/kpi_coverage.csv` | n, consecutive pairs, years with 8+ months |
 | `data/clean/outliers_flagged.csv` | The 7 flagged rows |
 | `data/clean/scenario_demo.csv` | Demonstration only: 15% vs 5% loss and +0/+3 KES/kg extras are stated assumptions, not measured costs |
-| `kpi_volatility_excl_flagged.csv` | volatility excluding flagged rows |
 
 ## How to reproduce
 
