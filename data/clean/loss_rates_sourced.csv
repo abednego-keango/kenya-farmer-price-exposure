@@ -1,0 +1,11 @@
+crop,scenario,loss_pct,measure,source,evidence_quality
+Tomatoes,low,16.4,"Farmer-stage loss, % of original value (Laikipia County survey)","IFPRI/A4NH, 2021, post-harvest losses and food safety in tomatoes, Laikipia County",direct
+Tomatoes,central,28.0,"Whole-chain loss, % of original value (Laikipia County survey)","IFPRI/A4NH, 2021, post-harvest losses and food safety in tomatoes, Laikipia County",direct
+Tomatoes,high,72.0,"Average farmer-reported loss (small sample, Mwea)","Factors Influencing Tomato Post-harvest Losses in Mwea, Kenya (Kenyatta University repository, 2023)","weak (small sample, self-reported)"
+Onions (dry),low,10.0,Loss attributed to rots by about 40% of respondents (farm level),"Postharvest losses of bulb onion in selected sub-counties of Kenya (AJFAND, 2021)",weak (partial finding)
+Onions (dry),central,30.0,"Farm-level postharvest loss, mainly rotting","Postharvest losses of bulb onion in selected sub-counties of Kenya (AJFAND, 2021)",direct
+Onions (dry),high,60.0,"Horticulture-wide upper bound, not onion-specific","COMESA postharvest loss plan, as reported by The Star, 15 May 2024",proxy
+"Potatoes (Irish, white)",central,23.0,National production lost annually (estimates of 19-23%; an older estimate is about 37%),"IFPRI, 2026, pre- and postharvest losses in the Irish potato value chain in Kenya",direct
+"Maize (white, dry)",central,25.0,Postharvest loss (APHLIS 24.9% for 2010; 16.7% for 2019; ICIPE 21-29% after 6 months of storage),APHLIS Kenya maize tables; ICIPE policy brief on postharvest losses in Kenya,direct (range 17-36%)
+Beans (rosecoco),central,7.7,Storage loss from insects over 4 months (single stage),ICIPE policy brief on postharvest losses in Kenya,weak (one storage-stage figure)
+Kale,central,30.0,Leafy-vegetable proxy (12.6-34.4% economic loss for African nightshade; up to 50% in reviews),"Gogo et al., 2017 supply-chain study; Frontiers in Sustainable Food Systems, 2023 review",proxy (not kale-specific)

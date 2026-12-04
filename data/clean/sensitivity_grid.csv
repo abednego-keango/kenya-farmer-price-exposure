@@ -1,0 +1,296 @@
+crop,scenario,baseline_loss_pct,new_loss_pct,price_change_pct,income_change_pct
+Tomatoes,low,16.4,16.4,-10,-10.0
+Tomatoes,low,16.4,16.4,-5,-5.0
+Tomatoes,low,16.4,16.4,0,0.0
+Tomatoes,low,16.4,16.4,5,5.0
+Tomatoes,low,16.4,16.4,10,10.0
+Tomatoes,low,16.4,15.0,-10,-8.5
+Tomatoes,low,16.4,15.0,-5,-3.4
+Tomatoes,low,16.4,15.0,0,1.7
+Tomatoes,low,16.4,15.0,5,6.8
+Tomatoes,low,16.4,15.0,10,11.8
+Tomatoes,low,16.4,10.0,-10,-3.1
+Tomatoes,low,16.4,10.0,-5,2.3
+Tomatoes,low,16.4,10.0,0,7.7
+Tomatoes,low,16.4,10.0,5,13.0
+Tomatoes,low,16.4,10.0,10,18.4
+Tomatoes,low,16.4,5.0,-10,2.3
+Tomatoes,low,16.4,5.0,-5,8.0
+Tomatoes,low,16.4,5.0,0,13.6
+Tomatoes,low,16.4,5.0,5,19.3
+Tomatoes,low,16.4,5.0,10,25.0
+Tomatoes,low,16.4,2.5,-10,5.0
+Tomatoes,low,16.4,2.5,-5,10.8
+Tomatoes,low,16.4,2.5,0,16.6
+Tomatoes,low,16.4,2.5,5,22.5
+Tomatoes,low,16.4,2.5,10,28.3
+Tomatoes,central,28.0,28.0,-10,-10.0
+Tomatoes,central,28.0,28.0,-5,-5.0
+Tomatoes,central,28.0,28.0,0,0.0
+Tomatoes,central,28.0,28.0,5,5.0
+Tomatoes,central,28.0,28.0,10,10.0
+Tomatoes,central,28.0,20.0,-10,0.0
+Tomatoes,central,28.0,20.0,-5,5.6
+Tomatoes,central,28.0,20.0,0,11.1
+Tomatoes,central,28.0,20.0,5,16.7
+Tomatoes,central,28.0,20.0,10,22.2
+Tomatoes,central,28.0,15.0,-10,6.2
+Tomatoes,central,28.0,15.0,-5,12.2
+Tomatoes,central,28.0,15.0,0,18.1
+Tomatoes,central,28.0,15.0,5,24.0
+Tomatoes,central,28.0,15.0,10,29.9
+Tomatoes,central,28.0,10.0,-10,12.5
+Tomatoes,central,28.0,10.0,-5,18.8
+Tomatoes,central,28.0,10.0,0,25.0
+Tomatoes,central,28.0,10.0,5,31.3
+Tomatoes,central,28.0,10.0,10,37.5
+Tomatoes,central,28.0,5.0,-10,18.8
+Tomatoes,central,28.0,5.0,-5,25.3
+Tomatoes,central,28.0,5.0,0,31.9
+Tomatoes,central,28.0,5.0,5,38.5
+Tomatoes,central,28.0,5.0,10,45.1
+Tomatoes,central,28.0,2.5,-10,21.9
+Tomatoes,central,28.0,2.5,-5,28.6
+Tomatoes,central,28.0,2.5,0,35.4
+Tomatoes,central,28.0,2.5,5,42.2
+Tomatoes,central,28.0,2.5,10,49.0
+Tomatoes,high,72.0,72.0,-10,-10.0
+Tomatoes,high,72.0,72.0,-5,-5.0
+Tomatoes,high,72.0,72.0,0,0.0
+Tomatoes,high,72.0,72.0,5,5.0
+Tomatoes,high,72.0,72.0,10,10.0
+Tomatoes,high,72.0,50.0,-10,60.7
+Tomatoes,high,72.0,50.0,-5,69.6
+Tomatoes,high,72.0,50.0,0,78.6
+Tomatoes,high,72.0,50.0,5,87.5
+Tomatoes,high,72.0,50.0,10,96.4
+Tomatoes,high,72.0,40.0,-10,92.9
+Tomatoes,high,72.0,40.0,-5,103.6
+Tomatoes,high,72.0,40.0,0,114.3
+Tomatoes,high,72.0,40.0,5,125.0
+Tomatoes,high,72.0,40.0,10,135.7
+Tomatoes,high,72.0,30.0,-10,125.0
+Tomatoes,high,72.0,30.0,-5,137.5
+Tomatoes,high,72.0,30.0,0,150.0
+Tomatoes,high,72.0,30.0,5,162.5
+Tomatoes,high,72.0,30.0,10,175.0
+Tomatoes,high,72.0,20.0,-10,157.1
+Tomatoes,high,72.0,20.0,-5,171.4
+Tomatoes,high,72.0,20.0,0,185.7
+Tomatoes,high,72.0,20.0,5,200.0
+Tomatoes,high,72.0,20.0,10,214.3
+Tomatoes,high,72.0,15.0,-10,173.2
+Tomatoes,high,72.0,15.0,-5,188.4
+Tomatoes,high,72.0,15.0,0,203.6
+Tomatoes,high,72.0,15.0,5,218.7
+Tomatoes,high,72.0,15.0,10,233.9
+Tomatoes,high,72.0,10.0,-10,189.3
+Tomatoes,high,72.0,10.0,-5,205.4
+Tomatoes,high,72.0,10.0,0,221.4
+Tomatoes,high,72.0,10.0,5,237.5
+Tomatoes,high,72.0,10.0,10,253.6
+Tomatoes,high,72.0,5.0,-10,205.4
+Tomatoes,high,72.0,5.0,-5,222.3
+Tomatoes,high,72.0,5.0,0,239.3
+Tomatoes,high,72.0,5.0,5,256.2
+Tomatoes,high,72.0,5.0,10,273.2
+Tomatoes,high,72.0,2.5,-10,213.4
+Tomatoes,high,72.0,2.5,-5,230.8
+Tomatoes,high,72.0,2.5,0,248.2
+Tomatoes,high,72.0,2.5,5,265.6
+Tomatoes,high,72.0,2.5,10,283.0
+Onions (dry),low,10.0,10.0,-10,-10.0
+Onions (dry),low,10.0,10.0,-5,-5.0
+Onions (dry),low,10.0,10.0,0,0.0
+Onions (dry),low,10.0,10.0,5,5.0
+Onions (dry),low,10.0,10.0,10,10.0
+Onions (dry),low,10.0,5.0,-10,-5.0
+Onions (dry),low,10.0,5.0,-5,0.3
+Onions (dry),low,10.0,5.0,0,5.6
+Onions (dry),low,10.0,5.0,5,10.8
+Onions (dry),low,10.0,5.0,10,16.1
+Onions (dry),low,10.0,2.5,-10,-2.5
+Onions (dry),low,10.0,2.5,-5,2.9
+Onions (dry),low,10.0,2.5,0,8.3
+Onions (dry),low,10.0,2.5,5,13.7
+Onions (dry),low,10.0,2.5,10,19.2
+Onions (dry),central,30.0,30.0,-10,-10.0
+Onions (dry),central,30.0,30.0,-5,-5.0
+Onions (dry),central,30.0,30.0,0,0.0
+Onions (dry),central,30.0,30.0,5,5.0
+Onions (dry),central,30.0,30.0,10,10.0
+Onions (dry),central,30.0,20.0,-10,2.9
+Onions (dry),central,30.0,20.0,-5,8.6
+Onions (dry),central,30.0,20.0,0,14.3
+Onions (dry),central,30.0,20.0,5,20.0
+Onions (dry),central,30.0,20.0,10,25.7
+Onions (dry),central,30.0,15.0,-10,9.3
+Onions (dry),central,30.0,15.0,-5,15.4
+Onions (dry),central,30.0,15.0,0,21.4
+Onions (dry),central,30.0,15.0,5,27.5
+Onions (dry),central,30.0,15.0,10,33.6
+Onions (dry),central,30.0,10.0,-10,15.7
+Onions (dry),central,30.0,10.0,-5,22.1
+Onions (dry),central,30.0,10.0,0,28.6
+Onions (dry),central,30.0,10.0,5,35.0
+Onions (dry),central,30.0,10.0,10,41.4
+Onions (dry),central,30.0,5.0,-10,22.1
+Onions (dry),central,30.0,5.0,-5,28.9
+Onions (dry),central,30.0,5.0,0,35.7
+Onions (dry),central,30.0,5.0,5,42.5
+Onions (dry),central,30.0,5.0,10,49.3
+Onions (dry),central,30.0,2.5,-10,25.4
+Onions (dry),central,30.0,2.5,-5,32.3
+Onions (dry),central,30.0,2.5,0,39.3
+Onions (dry),central,30.0,2.5,5,46.2
+Onions (dry),central,30.0,2.5,10,53.2
+Onions (dry),high,60.0,60.0,-10,-10.0
+Onions (dry),high,60.0,60.0,-5,-5.0
+Onions (dry),high,60.0,60.0,0,0.0
+Onions (dry),high,60.0,60.0,5,5.0
+Onions (dry),high,60.0,60.0,10,10.0
+Onions (dry),high,60.0,50.0,-10,12.5
+Onions (dry),high,60.0,50.0,-5,18.7
+Onions (dry),high,60.0,50.0,0,25.0
+Onions (dry),high,60.0,50.0,5,31.2
+Onions (dry),high,60.0,50.0,10,37.5
+Onions (dry),high,60.0,40.0,-10,35.0
+Onions (dry),high,60.0,40.0,-5,42.5
+Onions (dry),high,60.0,40.0,0,50.0
+Onions (dry),high,60.0,40.0,5,57.5
+Onions (dry),high,60.0,40.0,10,65.0
+Onions (dry),high,60.0,30.0,-10,57.5
+Onions (dry),high,60.0,30.0,-5,66.2
+Onions (dry),high,60.0,30.0,0,75.0
+Onions (dry),high,60.0,30.0,5,83.7
+Onions (dry),high,60.0,30.0,10,92.5
+Onions (dry),high,60.0,20.0,-10,80.0
+Onions (dry),high,60.0,20.0,-5,90.0
+Onions (dry),high,60.0,20.0,0,100.0
+Onions (dry),high,60.0,20.0,5,110.0
+Onions (dry),high,60.0,20.0,10,120.0
+Onions (dry),high,60.0,15.0,-10,91.2
+Onions (dry),high,60.0,15.0,-5,101.9
+Onions (dry),high,60.0,15.0,0,112.5
+Onions (dry),high,60.0,15.0,5,123.1
+Onions (dry),high,60.0,15.0,10,133.8
+Onions (dry),high,60.0,10.0,-10,102.5
+Onions (dry),high,60.0,10.0,-5,113.7
+Onions (dry),high,60.0,10.0,0,125.0
+Onions (dry),high,60.0,10.0,5,136.2
+Onions (dry),high,60.0,10.0,10,147.5
+Onions (dry),high,60.0,5.0,-10,113.7
+Onions (dry),high,60.0,5.0,-5,125.6
+Onions (dry),high,60.0,5.0,0,137.5
+Onions (dry),high,60.0,5.0,5,149.4
+Onions (dry),high,60.0,5.0,10,161.2
+Onions (dry),high,60.0,2.5,-10,119.4
+Onions (dry),high,60.0,2.5,-5,131.6
+Onions (dry),high,60.0,2.5,0,143.8
+Onions (dry),high,60.0,2.5,5,155.9
+Onions (dry),high,60.0,2.5,10,168.1
+"Potatoes (Irish, white)",central,23.0,23.0,-10,-10.0
+"Potatoes (Irish, white)",central,23.0,23.0,-5,-5.0
+"Potatoes (Irish, white)",central,23.0,23.0,0,0.0
+"Potatoes (Irish, white)",central,23.0,23.0,5,5.0
+"Potatoes (Irish, white)",central,23.0,23.0,10,10.0
+"Potatoes (Irish, white)",central,23.0,20.0,-10,-6.5
+"Potatoes (Irish, white)",central,23.0,20.0,-5,-1.3
+"Potatoes (Irish, white)",central,23.0,20.0,0,3.9
+"Potatoes (Irish, white)",central,23.0,20.0,5,9.1
+"Potatoes (Irish, white)",central,23.0,20.0,10,14.3
+"Potatoes (Irish, white)",central,23.0,15.0,-10,-0.6
+"Potatoes (Irish, white)",central,23.0,15.0,-5,4.9
+"Potatoes (Irish, white)",central,23.0,15.0,0,10.4
+"Potatoes (Irish, white)",central,23.0,15.0,5,15.9
+"Potatoes (Irish, white)",central,23.0,15.0,10,21.4
+"Potatoes (Irish, white)",central,23.0,10.0,-10,5.2
+"Potatoes (Irish, white)",central,23.0,10.0,-5,11.0
+"Potatoes (Irish, white)",central,23.0,10.0,0,16.9
+"Potatoes (Irish, white)",central,23.0,10.0,5,22.7
+"Potatoes (Irish, white)",central,23.0,10.0,10,28.6
+"Potatoes (Irish, white)",central,23.0,5.0,-10,11.0
+"Potatoes (Irish, white)",central,23.0,5.0,-5,17.2
+"Potatoes (Irish, white)",central,23.0,5.0,0,23.4
+"Potatoes (Irish, white)",central,23.0,5.0,5,29.5
+"Potatoes (Irish, white)",central,23.0,5.0,10,35.7
+"Potatoes (Irish, white)",central,23.0,2.5,-10,14.0
+"Potatoes (Irish, white)",central,23.0,2.5,-5,20.3
+"Potatoes (Irish, white)",central,23.0,2.5,0,26.6
+"Potatoes (Irish, white)",central,23.0,2.5,5,33.0
+"Potatoes (Irish, white)",central,23.0,2.5,10,39.3
+"Maize (white, dry)",central,25.0,25.0,-10,-10.0
+"Maize (white, dry)",central,25.0,25.0,-5,-5.0
+"Maize (white, dry)",central,25.0,25.0,0,0.0
+"Maize (white, dry)",central,25.0,25.0,5,5.0
+"Maize (white, dry)",central,25.0,25.0,10,10.0
+"Maize (white, dry)",central,25.0,20.0,-10,-4.0
+"Maize (white, dry)",central,25.0,20.0,-5,1.3
+"Maize (white, dry)",central,25.0,20.0,0,6.7
+"Maize (white, dry)",central,25.0,20.0,5,12.0
+"Maize (white, dry)",central,25.0,20.0,10,17.3
+"Maize (white, dry)",central,25.0,15.0,-10,2.0
+"Maize (white, dry)",central,25.0,15.0,-5,7.7
+"Maize (white, dry)",central,25.0,15.0,0,13.3
+"Maize (white, dry)",central,25.0,15.0,5,19.0
+"Maize (white, dry)",central,25.0,15.0,10,24.7
+"Maize (white, dry)",central,25.0,10.0,-10,8.0
+"Maize (white, dry)",central,25.0,10.0,-5,14.0
+"Maize (white, dry)",central,25.0,10.0,0,20.0
+"Maize (white, dry)",central,25.0,10.0,5,26.0
+"Maize (white, dry)",central,25.0,10.0,10,32.0
+"Maize (white, dry)",central,25.0,5.0,-10,14.0
+"Maize (white, dry)",central,25.0,5.0,-5,20.3
+"Maize (white, dry)",central,25.0,5.0,0,26.7
+"Maize (white, dry)",central,25.0,5.0,5,33.0
+"Maize (white, dry)",central,25.0,5.0,10,39.3
+"Maize (white, dry)",central,25.0,2.5,-10,17.0
+"Maize (white, dry)",central,25.0,2.5,-5,23.5
+"Maize (white, dry)",central,25.0,2.5,0,30.0
+"Maize (white, dry)",central,25.0,2.5,5,36.5
+"Maize (white, dry)",central,25.0,2.5,10,43.0
+Beans (rosecoco),central,7.7,7.7,-10,-10.0
+Beans (rosecoco),central,7.7,7.7,-5,-5.0
+Beans (rosecoco),central,7.7,7.7,0,0.0
+Beans (rosecoco),central,7.7,7.7,5,5.0
+Beans (rosecoco),central,7.7,7.7,10,10.0
+Beans (rosecoco),central,7.7,5.0,-10,-7.4
+Beans (rosecoco),central,7.7,5.0,-5,-2.2
+Beans (rosecoco),central,7.7,5.0,0,2.9
+Beans (rosecoco),central,7.7,5.0,5,8.1
+Beans (rosecoco),central,7.7,5.0,10,13.2
+Beans (rosecoco),central,7.7,2.5,-10,-4.9
+Beans (rosecoco),central,7.7,2.5,-5,0.4
+Beans (rosecoco),central,7.7,2.5,0,5.6
+Beans (rosecoco),central,7.7,2.5,5,10.9
+Beans (rosecoco),central,7.7,2.5,10,16.2
+Kale,central,30.0,30.0,-10,-10.0
+Kale,central,30.0,30.0,-5,-5.0
+Kale,central,30.0,30.0,0,0.0
+Kale,central,30.0,30.0,5,5.0
+Kale,central,30.0,30.0,10,10.0
+Kale,central,30.0,20.0,-10,2.9
+Kale,central,30.0,20.0,-5,8.6
+Kale,central,30.0,20.0,0,14.3
+Kale,central,30.0,20.0,5,20.0
+Kale,central,30.0,20.0,10,25.7
+Kale,central,30.0,15.0,-10,9.3
+Kale,central,30.0,15.0,-5,15.4
+Kale,central,30.0,15.0,0,21.4
+Kale,central,30.0,15.0,5,27.5
+Kale,central,30.0,15.0,10,33.6
+Kale,central,30.0,10.0,-10,15.7
+Kale,central,30.0,10.0,-5,22.1
+Kale,central,30.0,10.0,0,28.6
+Kale,central,30.0,10.0,5,35.0
+Kale,central,30.0,10.0,10,41.4
+Kale,central,30.0,5.0,-10,22.1
+Kale,central,30.0,5.0,-5,28.9
+Kale,central,30.0,5.0,0,35.7
+Kale,central,30.0,5.0,5,42.5
+Kale,central,30.0,5.0,10,49.3
+Kale,central,30.0,2.5,-10,25.4
+Kale,central,30.0,2.5,-5,32.3
+Kale,central,30.0,2.5,0,39.3
+Kale,central,30.0,2.5,5,46.2
+Kale,central,30.0,2.5,10,53.2
