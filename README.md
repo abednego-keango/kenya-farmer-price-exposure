@@ -183,6 +183,74 @@ Kangemi is cheaper than most comparison markets, especially Kibuye. Nairobi's pr
 
 **Excluded from claims** (kept in the panel): Kathonzweni Beans (rosecoco), n = 2; Kibuye Cabbage, n = 6 (5 paired months).
 
+## Scenario analysis: loss and price sensitivity (assumptions, not findings)
+ 
+The WFP file has no information on spoilage or farmer income, so this section does not measure either. It asks a "what would have to be true" question using loss rates taken from published studies.
+ 
+**Logic.** Farmer income per harvested tonne = price × (1 − share lost). A buyer such as a distributor could raise that by cutting losses, by paying a better price, or both. The grid shows the change in income for each combination, relative to a stated starting loss rate. A pay-less-than-market case is included because a distributor takes a margin.
+ 
+**What this does not show.** It does not show that any distributor reduced losses or raised farmer income. Loss rates come from different studies that measure different things (volume or value, farm stage or whole chain), mostly from single counties and often from farmer self-reports. Check the original source before quoting a figure.
+ 
+### Baseline loss rates used
+ 
+| Crop | Scenario | Loss | Source and measure | Evidence |
+|---|---|---|---|---|
+| Tomatoes | low | 16.4% | Farmer-stage loss, % of value; IFPRI/A4NH 2021, Laikipia County | direct |
+| Tomatoes | central | 28% | Whole-chain loss, % of value; same Laikipia survey | direct |
+| Tomatoes | high | 72% | Average farmer-reported loss, small sample in Mwea (Kenyatta University repository, 2023) | weak |
+| Onions (dry) | low | 10% | Loss attributed to rots by about 40% of respondents; AJFAND 2021 | weak |
+| Onions (dry) | central | 30% | Farm-level postharvest loss, mainly rotting; AJFAND 2021 | direct |
+| Onions (dry) | high | 60% | Horticulture-wide upper bound, not onion-specific; COMESA, as reported by The Star, 2024 | proxy |
+| Potatoes (Irish, white) | central | 23% | National production lost annually (estimates of 19–23%; an older estimate about 37%); IFPRI 2026 | direct |
+| Maize (white, dry) | central | 25% | APHLIS 24.9% (2010) and 16.7% (2019); ICIPE 21–29% after 6 months of storage | direct, range 17–36% |
+| Beans (rosecoco) | central | 7.7% | Storage loss from insects over 4 months, one stage only; ICIPE policy brief | weak |
+| Kale | central | 30% | Leafy-vegetable proxy (12.6–34.4% economic loss for African nightshade; up to 50% in reviews) | proxy, not kale-specific |
+ 
+Cabbage is left out: no crop-specific loss figure was found and its price unit is unverified. Tomatoes and onions get low, central, and high scenarios because their published ranges are widest. The other crops use the central value only.
+ 
+### Example grid: tomatoes, central baseline (28% loss)
+ 
+Change in farmer income per harvested tonne, by new loss rate (rows) and change in price paid to the farmer (columns):
+ 
+| New loss rate | Price −10% | Price −5% | Price 0% | Price +5% | Price +10% |
+|---|---|---|---|---|---|
+| 28% (no change) | −10.0% | −5.0% | 0.0% | +5.0% | +10.0% |
+| 20% | 0.0% | +5.6% | +11.1% | +16.7% | +22.2% |
+| 15% | +6.2% | +12.2% | +18.1% | +24.0% | +29.9% |
+| 10% | +12.5% | +18.8% | +25.0% | +31.3% | +37.5% |
+| 5% | +18.8% | +25.3% | +31.9% | +38.5% | +45.1% |
+| 2.5% | +21.9% | +28.6% | +35.4% | +42.2% | +49.0% |
+ 
+Grids for every crop and scenario are in `data/clean/sensitivity_grid.csv`.
+ 
+### Break-even: what loss rate gives a 10% income gain?
+ 
+| Crop | Scenario | Starting loss | Loss needed if price is unchanged | Loss needed if buyer pays 5% below market |
+|---|---|---|---|---|
+| Tomatoes | low | 16.4% | 8.0% | 3.2% |
+| Tomatoes | central | 28% | 20.8% | 16.6% |
+| Tomatoes | high | 72% | 69.2% | 67.6% |
+| Onions (dry) | low | 10% | 1.0% | not achievable |
+| Onions (dry) | central | 30% | 23.0% | 18.9% |
+| Onions (dry) | high | 60% | 56.0% | 53.7% |
+| Potatoes (Irish, white) | central | 23% | 15.3% | 10.8% |
+| Maize (white, dry) | central | 25% | 17.5% | 13.2% |
+| Beans (rosecoco) | central | 7.7% | not achievable | not achievable |
+| Kale | central | 30% | 23.0% | 18.9% |
+ 
+"Not achievable" means the required loss rate would be below zero, so no loss reduction alone could deliver the gain. In the central scenarios, a distributor paying the market price would need to cut loss by roughly 7–8 percentage points for a 10% gain, and by about 11–12 points if it pays 5% less. Under the high baselines, grids show very large gains from big loss cuts because the starting loss is assumed to be so high. The break-even table is the better guide there.
+ 
+**A claim, not evidence.** An IFC press release (2018) quoted Twiga as limiting post-harvest losses to 5%, against 30% in informal markets. That is a company statement. It is included only as a "stated best case", which is why the grid has 5% and 2.5% rows.
+ 
+### Files
+ 
+| File | Contents |
+|---|---|
+| `data/clean/loss_rates_sourced.csv` | Baseline loss rates with measure, source, and evidence quality |
+| `data/clean/sensitivity_grid.csv` | Income change for every crop, scenario, new loss rate, and price change |
+| `data/clean/breakeven_10pct.csv` | Loss rate needed for a 10% income gain at each price change |
+| `notebooks/10_sensitivity_grid.py` | Script that produces all three files |
+ 
 ## KPI files
 
 | File | Contents |
