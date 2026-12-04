@@ -261,7 +261,9 @@ Grids for every crop and scenario are in `data/clean/sensitivity_grid.csv`.
 | `data/clean/kpi_extra.csv` | Seasonal amplitude and glut share (minimum n = 8) |
 | `data/clean/kpi_coverage.csv` | n, consecutive pairs, years with 8+ months |
 | `data/clean/outliers_flagged.csv` | The 7 flagged rows |
-| `data/clean/scenario_demo.csv` | Demonstration only: 15% vs 5% loss and +0/+3 KES/kg extras are stated assumptions, not measured costs |
+| `data/clean/loss_rates_sourced.csv` | Baseline loss rates from published studies, with measure, source, and evidence quality |
+| `data/clean/sensitivity_grid.csv` | Change in farmer income per harvested tonne for each crop, scenario, new loss rate, and price change |
+| `data/clean/breakeven_10pct.csv` | Loss rate needed for a 10% income gain at each price change |
 
 ## How to reproduce
 
@@ -276,7 +278,10 @@ python notebooks\05_kpis.py
 python notebooks\07_extra_kpis.py
 python notebooks\08_robustness_checks.py
 python notebooks\09_flags_and_volatility.py
+python notebooks\10_sensitivity_grid.py
 ```
+
+| `data/clean/scenario_demo.csv` | Superseded by the sourced grid above. Kept for reference only: 15% vs 5% loss and +0/+3 KES/kg extras are stated assumptions, not measured costs |
 
 `06_scenario.py` regenerates the labelled demo file only and is not part of the core pipeline.
 
