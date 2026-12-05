@@ -314,7 +314,7 @@ Grids for every crop and scenario are in `data/clean/sensitivity_grid.csv`.
 
 ![Price Explorer dashboard](dashboards/01_price_explorer.png)
 
-Interactive Tableau Public workbook: [Open the Tableau dashboards](https://public.tableau.com/views/KenyaFarmerPriceExposureWhereWholesalePricesSwingandWhataDistributorWouldHavetoDeliver/PriceExplorer)
+Interactive Tableau Public workbook: [Open the Tableau dashboards](https://public.tableau.com/views/KenyaFarmerPriceExposureWhereWholesalePricesSwingandWhataDistributorWouldHavetoDelive/PriceExplorer)
 
 | Dashboard | What it shows |
 |---|---|
