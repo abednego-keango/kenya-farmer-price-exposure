@@ -12,7 +12,7 @@ This README documents the data, method, and findings. Spreads are **gross** KES 
 
 **Decision.** Where should a distributor look first for farmers exposed to price instability and loss, and what would it have to deliver for a farm-gate bid to make sense?
 
-**Short answer.** In this panel, tomatoes and potatoes carry the most price instability, and Kibuye (Kisumu) shows the widest seasonal swings. A distributor paying the market price would need to cut farm-level loss by about 7–8 percentage points to raise farmer income per harvested tonne by 10%, or about 11–12 points if it pays 5% below market. The loss figures are scenario assumptions from published studies, not measured outcomes.
+**Short answer.** In this panel, tomatoes, potatoes, and onions carry the most price instability among the crops with reliable units, and tomatoes and potatoes show the largest seasonal swings, with Kibuye (Kisumu) the widest.
 
 ### 1. Where price instability is highest (January 2021 – September 2026)
 
@@ -140,7 +140,7 @@ Python checks in `notebooks/04_data_tests.py` (not a dbt project): uniqueness, p
 | Glut share | Share of months below 80% of a median (full-series and same-year medians both reported) | At least 8 months |
 | Kibuye/Kangemi ratio | Median of Kibuye price ÷ Kangemi price, same month | At least 8 pairs |
 
-## Observed facts (not a Finding)
+## Supporting results (detail behind the Finding)
 
 ### Volatility
 
@@ -166,7 +166,7 @@ Only cells with at least 3 years of 8+ months are reported. Excluding flagged ro
 
 | Market | Product | Amplitude (KES/kg) | n months | Years |
 |---|---|---|---|---|
-| Eldoret | Cabbage | 24.4 | 45 | 4 |
+| Eldoret | Cabbage (unit unverified) | 24.4 | 45 | 4 |
 | Eldoret | Kale | 60.0 | 40 | 3 |
 | Eldoret | Maize (white, dry) | 12.4 | 44 | 3 |
 | Eldoret | Potatoes (Irish, white) | 24.1 | 44 | 3 |
@@ -354,7 +354,7 @@ python notebooks\09_flags_and_volatility.py
 python notebooks\10_sensitivity_grid.py
 ```
 
-| `data/clean/scenario_demo.csv` | Superseded by the sourced grid above. Kept for reference only: 15% vs 5% loss and +0/+3 KES/kg extras are stated assumptions, not measured costs |
+`06_scenario.py` and `data/clean/scenario_demo.csv` are an early demonstration (15% vs 5% loss, +0/+3 KES/kg extras, all assumptions). They are superseded by `10_sensitivity_grid.py` and are not part of the core pipeline.
 
 `06_scenario.py` regenerates the labelled demo file only and is not part of the core pipeline.
 
