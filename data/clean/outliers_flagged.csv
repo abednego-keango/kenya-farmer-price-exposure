@@ -1,0 +1,8 @@
+date,year,month,market,product,unit,kg_in_unit,price_unit_kes,price_kes_per_kg,currency,flag_outlier
+2021-04-15,2021,4,Kibuye (Kisumu),Onions (dry),13 KG,13.0,3825.0,294.2307692307692,KES,True
+2021-08-15,2021,8,Kibuye (Kisumu),"Potatoes (Irish, white)",50 KG,50.0,800.0,16.0,KES,True
+2022-08-15,2022,8,Eldoret town (Uasin Gishu),Cabbage,126 KG,126.0,1291.5,10.25,KES,True
+2022-09-15,2022,9,Eldoret town (Uasin Gishu),Kale,50 KG,50.0,500.0,10.0,KES,True
+2024-03-15,2024,3,Eldoret town (Uasin Gishu),Tomatoes,64 KG,64.0,426.88,6.67,KES,True
+2024-04-15,2024,4,Kathonzweni (Makueni),Onions (dry),13 KG,13.0,2795.0,215.0,KES,True
+2026-07-15,2026,7,Kibuye (Kisumu),Kale,50 KG,50.0,4759.33,95.1866,KES,True

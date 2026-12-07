@@ -1,29 +1,29 @@
-market,product,n,median_price,mom_median,mom_stdev
-Eldoret town (Uasin Gishu),Beans (rosecoco),26,128.5,0.3590909090909046,16.876571463957973
-Eldoret town (Uasin Gishu),Cabbage,44,32.5,2.0820463480479496,25.054730825007457
-Eldoret town (Uasin Gishu),Kale,39,32.5,0.0,43.96682152086679
-Eldoret town (Uasin Gishu),"Maize (white, dry)",43,45.0,2.7777777777777777,17.29947015180962
-Eldoret town (Uasin Gishu),Onions (dry),43,60.0,1.5402380529401472,26.88339419334571
-Eldoret town (Uasin Gishu),"Potatoes (Irish, white)",43,41.62,3.2,26.316776960566536
-Eldoret town (Uasin Gishu),Tomatoes,42,65.2890625,0.7643495817709836,188.60109275867472
-Kangemi (Nairobi),Beans (rosecoco),31,106.66333333333334,0.67502410800386,16.534212598397023
-Kangemi (Nairobi),Cabbage,31,17.5,9.155766944114143,44.62181963999726
-Kangemi (Nairobi),Kale,16,24.5,9.347826086956522,42.71939859625924
-Kangemi (Nairobi),"Maize (white, dry)",48,48.615,0.1253132832080194,11.74108353498303
-Kangemi (Nairobi),Onions (dry),37,69.76923076923077,-2.2381951731374694,32.92135309755876
-Kangemi (Nairobi),"Potatoes (Irish, white)",42,49.7,3.3461831828166906,23.83212951520925
-Kangemi (Nairobi),Tomatoes,39,58.203125,-0.7461902259590145,28.40491844364395
-Kathonzweni (Makueni),Beans (rosecoco),1,110.0,-2.2222222222222223,
-Kathonzweni (Makueni),Cabbage,38,27.706349206349206,-1.8730895838231825,22.162683742415037
-Kathonzweni (Makueni),Kale,13,33.333400000000005,4.771428571428577,21.05872805584635
-Kathonzweni (Makueni),"Maize (white, dry)",37,40.0,0.0,15.146919417323419
-Kathonzweni (Makueni),Onions (dry),39,70.0,0.0,25.027593285810962
-Kathonzweni (Makueni),"Potatoes (Irish, white)",15,46.666599999999995,0.0,20.266225080357998
-Kathonzweni (Makueni),Tomatoes,38,46.665,0.0,25.274393165652455
-Kibuye (Kisumu),Beans (rosecoco),15,124.4,0.0,4.986339392098915
-Kibuye (Kisumu),Cabbage,5,45.0,12.5,20.722608496879452
-Kibuye (Kisumu),Kale,40,30.9675,-2.564155124653739,49.07952506516516
-Kibuye (Kisumu),"Maize (white, dry)",48,55.54,0.9518791199685426,12.58738335097447
-Kibuye (Kisumu),Onions (dry),25,92.3076923076923,0.0,59.560037643945726
-Kibuye (Kisumu),"Potatoes (Irish, white)",44,80.5,0.6172839506172839,36.54887677889587
-Kibuye (Kisumu),Tomatoes,46,107.6575,0.18640665328362652,26.11303722682401
+market,product,n,pairs,median_abs_pct,stdev_pct
+Eldoret town (Uasin Gishu),Beans (rosecoco),27,17,6.3,17.2
+Eldoret town (Uasin Gishu),Cabbage,45,38,16.3,26.1
+Eldoret town (Uasin Gishu),Kale,40,30,21.3,41.4
+Eldoret town (Uasin Gishu),"Maize (white, dry)",44,38,7.0,16.1
+Eldoret town (Uasin Gishu),Onions (dry),44,38,11.5,25.6
+Eldoret town (Uasin Gishu),"Potatoes (Irish, white)",44,36,16.5,26.1
+Eldoret town (Uasin Gishu),Tomatoes,43,36,15.9,29.9
+Kangemi (Nairobi),Beans (rosecoco),32,19,5.9,9.7
+Kangemi (Nairobi),Cabbage,32,21,24.7,46.9
+Kangemi (Nairobi),Kale,17,10,19.8,25.5
+Kangemi (Nairobi),"Maize (white, dry)",49,36,5.5,12.4
+Kangemi (Nairobi),Onions (dry),38,26,10.2,21.2
+Kangemi (Nairobi),"Potatoes (Irish, white)",43,30,9.0,21.9
+Kangemi (Nairobi),Tomatoes,40,29,14.7,29.3
+Kathonzweni (Makueni),Beans (rosecoco),2,1,2.2,
+Kathonzweni (Makueni),Cabbage,39,30,9.5,20.2
+Kathonzweni (Makueni),Kale,14,10,7.0,19.9
+Kathonzweni (Makueni),"Maize (white, dry)",38,30,2.8,14.3
+Kathonzweni (Makueni),Onions (dry),40,32,10.8,19.1
+Kathonzweni (Makueni),"Potatoes (Irish, white)",16,12,6.0,21.3
+Kathonzweni (Makueni),Tomatoes,39,30,5.1,18.0
+Kibuye (Kisumu),Beans (rosecoco),16,13,1.7,5.2
+Kibuye (Kisumu),Cabbage,6,4,15.3,
+Kibuye (Kisumu),Kale,41,36,11.8,50.9
+Kibuye (Kisumu),"Maize (white, dry)",49,45,4.3,10.0
+Kibuye (Kisumu),Onions (dry),26,17,14.6,72.0
+Kibuye (Kisumu),"Potatoes (Irish, white)",45,38,11.2,24.5
+Kibuye (Kisumu),Tomatoes,47,42,13.6,24.1
