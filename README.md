@@ -6,7 +6,66 @@ Wholesale market prices for seven crops in four Kenyan markets, cleaned and chec
 
 In this repo, *exposure* means wholesale price instability and glut frequency, used as a proxy. It does not measure farmer income, farm-gate prices, or post-harvest loss.
 
-This README documents the data and method. It is not a Finding, and no Finding has been written yet. Spreads are **gross** KES per kg (Kangemi minus a comparison market, same month), not profit. Haulage, loading, levies, shrinkage, and early payment are not quantified.
+This README documents the data, method, and findings. Spreads are **gross** KES per kg (Kangemi minus a comparison market, same month), not profit. Haulage, loading, levies, shrinkage, and early payment are not quantified. Scenario results are built on assumed loss rates from published studies, not on measured outcomes.
+
+## Finding
+
+**Decision.** Where should a distributor look first for farmers exposed to price instability and loss, and what would it have to deliver for a farm-gate bid to make sense?
+
+**Short answer.** In this panel, tomatoes, potatoes, and onions carry the most price instability among the crops with reliable units, and tomatoes and potatoes show the largest seasonal swings, with Kibuye (Kisumu) the widest.
+
+### 1. Where price instability is highest (January 2021 – September 2026)
+
+| Measure | Staples | Perishables |
+|---|---|---|
+| Volatility (std. dev. of monthly % change) | Maize 10–16%; beans 5–17% | Tomatoes 18–30%; potatoes 21–26%; onions 19–26% (excluding one flagged row) |
+| Seasonal amplitude (KES/kg) | Maize 12–20 | Tomatoes 13–85; potatoes 24–44 |
+
+- The widest seasonal swings are Kibuye tomatoes (85 KES/kg against a median of 107) and Kibuye potatoes (44).
+- Kathonzweni tomatoes show a low amplitude (13), but many of its prices repeat the same value, so this may reflect reporting practice.
+- Kale and cabbage are left out of the headline because kale looks unstable and cabbage's unit is unverified.
+- Glut share did not separate staples from perishables in the Kangemi series checked (maize about 20% and 10%, tomatoes about 12.5% and 7.5%, using full-series and same-year medians), so this finding rests on volatility and amplitude.
+
+### 2. The Nairobi price premium is small or absent
+
+Kangemi (Nairobi) was cheaper than most comparison markets. Nairobi was higher in most months only for:
+
+| Route | Median gross spread | Nairobi higher | n |
+|---|---|---|---|
+| Kathonzweni tomatoes | +12.1 KES/kg | 88% | 25 |
+| Eldoret potatoes | +2.2 KES/kg | 64% | 36 |
+| Eldoret onions | +4.9 KES/kg | 57% | 30 |
+
+Kathonzweni onions are a tie (+0.3 KES/kg, 52% of 23 months). Kibuye was above Kangemi for every crop (median ratio 1.13 for maize to 1.62 for tomatoes). These are gross spreads before haulage, handling, levies, shrinkage, and early payment, so none of these routes is shown to be profitable, and the data do not support a general "buy upcountry, sell in Nairobi" approach.
+
+### 3. What a distributor would have to deliver (scenario)
+
+Loss rate needed for a 10% gain in farmer income per harvested tonne:
+
+| Crop | Starting loss | Needed at market price | Needed if paying 5% below market |
+|---|---|---|---|
+| Tomatoes | 28% | 20.8% | 16.6% |
+| Onions (dry) | 30% | 23.0% | 18.9% |
+| Potatoes (Irish, white) | 23% | 15.3% | 10.8% |
+| Maize (white, dry) | 25% | 17.5% | 13.2% |
+| Kale (proxy) | 30% | 23.0% | 18.9% |
+| Beans (rosecoco) | 7.7% | not achievable | not achievable |
+
+If a distributor reached its own stated 5% loss rate (a company claim, not verified), farmer income per harvested tonne would rise about 32% at the market price and about 19% even at 10% below market (tomatoes, central baseline).
+
+### Call
+
+Test tomatoes and potatoes first, with Kibuye as the market showing the widest seasonal swings. A distributor's bid is only interesting if it can show a loss reduction of roughly 7–8 points at market price (11–12 if it pays 5% less) and still cover its own handling costs, which this analysis does not quantify. Maize and beans show the least price instability in this panel.
+
+### Confidence and what would change it
+
+| Part | Confidence | Why |
+|---|---|---|
+| Volatility and amplitude | Medium | Four markets, at least 3 years of 8+ months per amplitude cell, one flagged-row sensitivity check |
+| City vs comparison market spreads | Medium for direction and size; low for profit | Gross only |
+| Scenario results | Low to medium | Loss rates come from studies of different design and scope; kale is a proxy |
+
+This would change with farm-gate prices, volumes and rejection rates, distributor wastage data, haulage costs, a verified cabbage unit, and an explanation of Kibuye's tomato premium.
 
 ## Source
 
@@ -81,7 +140,7 @@ Python checks in `notebooks/04_data_tests.py` (not a dbt project): uniqueness, p
 | Glut share | Share of months below 80% of a median (full-series and same-year medians both reported) | At least 8 months |
 | Kibuye/Kangemi ratio | Median of Kibuye price ÷ Kangemi price, same month | At least 8 pairs |
 
-## Observed facts (not a Finding)
+## Supporting results (detail behind the Finding)
 
 ### Volatility
 
@@ -107,7 +166,7 @@ Only cells with at least 3 years of 8+ months are reported. Excluding flagged ro
 
 | Market | Product | Amplitude (KES/kg) | n months | Years |
 |---|---|---|---|---|
-| Eldoret | Cabbage | 24.4 | 45 | 4 |
+| Eldoret | Cabbage (unit unverified) | 24.4 | 45 | 4 |
 | Eldoret | Kale | 60.0 | 40 | 3 |
 | Eldoret | Maize (white, dry) | 12.4 | 44 | 3 |
 | Eldoret | Potatoes (Irish, white) | 24.1 | 44 | 3 |
@@ -250,7 +309,21 @@ Grids for every crop and scenario are in `data/clean/sensitivity_grid.csv`.
 | `data/clean/sensitivity_grid.csv` | Income change for every crop, scenario, new loss rate, and price change |
 | `data/clean/breakeven_10pct.csv` | Loss rate needed for a 10% income gain at each price change |
 | `notebooks/10_sensitivity_grid.py` | Script that produces all three files |
- 
+
+## Dashboards
+
+![Price Explorer dashboard](dashboards/01_price_explorer.png)
+
+Interactive Tableau Public workbook: [Open the Tableau dashboards](https://public.tableau.com/views/KenyaFarmerPriceExposureWhereWholesalePricesSwingandWhataDistributorWouldHavetoDelive/PriceExplorer)
+
+| Dashboard | What it shows |
+|---|---|
+| Price Explorer | Monthly wholesale price by product and market, with an option to exclude flagged rows |
+| Exposure Scorecard | Volatility, seasonal amplitude, glut share, and Kangemi-minus-comparison spreads, with n shown |
+| Scenario Simulator | Income-change heat map, break-even loss rates, and a what-if calculator, with the evidence quality of each baseline |
+
+Screenshots are in `dashboards/`.
+
 ## KPI files
 
 | File | Contents |
@@ -281,7 +354,7 @@ python notebooks\09_flags_and_volatility.py
 python notebooks\10_sensitivity_grid.py
 ```
 
-| `data/clean/scenario_demo.csv` | Superseded by the sourced grid above. Kept for reference only: 15% vs 5% loss and +0/+3 KES/kg extras are stated assumptions, not measured costs |
+`06_scenario.py` and `data/clean/scenario_demo.csv` are an early demonstration (15% vs 5% loss, +0/+3 KES/kg extras, all assumptions). They are superseded by `10_sensitivity_grid.py` and are not part of the core pipeline.
 
 `06_scenario.py` regenerates the labelled demo file only and is not part of the core pipeline.
 
@@ -295,11 +368,12 @@ Columns in `fact_prices.csv`: `date`, `year`, `month`, `market`, `product`, `uni
 - Coverage is uneven; thin cells stay in the panel and out of claims.
 - Cabbage kilograms are as recorded, unverified.
 - Kale prices look unstable (Eldoret amplitude of 60 KES/kg against a median of about 32; Kibuye volatility about 50%) and may mix bag or bundle sizes. Treat kale results with caution.
-- Many Kathonzweni tomato prices repeat the same value (for example KES 2,560 per crate, 40 KES/kg), so its low volatility may partly reflect reporting practice.
+- Many Kathonzweni tomato prices repeat the same value (for example, KES 2,560 per crate, 40 KES/kg), so its low volatility may partly reflect reporting practice.
 - Four markets cannot represent Kenya as a whole.
+- Loss rates are from published studies of different design and scope, not from this dataset.
 
 ## Status
 
-Tableau dashboard: not finished. Finding: not written yet.
+Tableau dashboards: published. Finding: written above.
 
-**Next:** a sourced loss-and-price sensitivity grid, then the dashboard, then the Finding.
+**Open items:** verify the cabbage unit; check whether Kibuye's tomato premium reflects crate or grade differences; obtain farm-gate prices and real loss data. **Possible extensions:** load the star schema into DuckDB and re-express the tests in dbt.
